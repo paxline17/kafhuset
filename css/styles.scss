@@ -10,7 +10,17 @@ $link-decoration: none;
 
 // 4. Include any default map overrides here
 $custom-colors: (
-	"farve": $cyan-400,
+	"light-pink": #EDBCD9,
+	"olive-green": #4B5323,
+	"golden-brown": #9A6D12,
+	"sand": #D8C2AD,
+	"caramel": #9D7250,
+	"brown": #795C45,
+	"dark-brown": #5C3F2D,
+	"light-gray": #D1CBC8,
+	"taupe": #A09593,
+	"white": #F9F9F9,
+	"black": #101010,
 );
 
 $theme-colors: map-merge($theme-colors, $custom-colors);
