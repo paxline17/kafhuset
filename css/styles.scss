@@ -27,4 +27,4 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 @import "bootstrapComponents";
 
-// 5. Du kan lave styling her...
+.kafhuset-navbar__booking { border-radius: 24px; }
