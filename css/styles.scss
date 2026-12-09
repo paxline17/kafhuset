@@ -56,6 +56,22 @@ body {
 }
 
 @font-face {
+	font-family: "Caveat";
+	src: url("../fonte/caveat.regular.ttf") format("truetype");
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Inter";
+	src: url("../fonte/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+@font-face {
 	font-family: "Inter 18pt";
 	src: url("../fonte/static/Inter_18pt-SemiBold.ttf") format("truetype");
 	font-style: normal;
@@ -268,6 +284,47 @@ body {
 	font-family: "Inter 18pt", "Inter", sans-serif;
 	font-size: .875rem;
 	line-height: 1.45;
+}
+
+.menuPage {
+	background: #f9f9f9;
+	color: #101010;
+}
+
+.menuHeader {
+	background: #5c3f2d;
+	color: #fff;
+}
+
+.menuTitle {
+	font-family: "Caveat", cursive;
+	font-weight: 400;
+	line-height: 1.2;
+}
+
+.menuContent {
+	max-width: 1216px;
+}
+
+.menuSectionTitle {
+	margin: 0 0 6px;
+	padding: 0 2px 3px;
+	border-bottom: 1px solid #aa978b;
+	font-family: "Caveat", cursive;
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 1.25;
+}
+
+.menuItems {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.menuItem {
+	min-width: 0;
+	padding: 8px 2px 9px;
+	border-bottom: 1px solid #d1cbc8;
 }
 
 .kafhuset-cookie__more {
