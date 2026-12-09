@@ -36,7 +36,7 @@ include "includes/navbar.php";
             <h1 class="handwritten display-3">Et hus med plads til hygge</h1>
             <p class="small mt-3 mb-0">Her er der plads til kaffe, kage og gode samtaler.</p>
         </div>
-        <img src="images/stue.jpg" alt="KAF stue" class="w-100 rounded-4">
+        <img src="img/cafeKaf/couch.jpg" alt="KAF sofa" class="w-100 rounded-4" style="aspect-ratio:3/2;object-fit:cover;min-width:0">
     </div>
 </section>
 
