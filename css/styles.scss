@@ -321,3 +321,165 @@ body {
 	font-family: "Inter Cookie Regular", sans-serif;
 	font-weight: 400;
 }
+
+@font-face {
+	font-family: "Inter Cookie Regular";
+	src: url("fonte/static/Inter_18pt-Regular.ttf") format("truetype");
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+}
+
+.kafhuset-cookie__description {
+	font-family: "Inter Cookie Regular", sans-serif;
+	font-weight: 400;
+}
+
+.kafhuset-events {
+	padding: 2rem 1rem 2.5rem;
+	background: #faf9f7;
+	color: #5c3f2d;
+}
+
+.kafhuset-events__inner {
+	max-width: 74rem;
+	margin-inline: auto;
+}
+
+.kafhuset-events__header {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: .85rem;
+	margin-bottom: 1.25rem;
+}
+
+.kafhuset-events__title {
+	align-self: flex-start;
+	margin: 0;
+	font-family: "Caveat", cursive;
+	font-size: 2rem;
+	font-weight: 700;
+	line-height: 1.2;
+	color: #5c3f2d;
+}
+
+.kafhuset-events__all {
+	display: inline-flex;
+	min-height: 2.5rem;
+	align-items: center;
+	gap: .5rem;
+	padding: .5rem 1.15rem;
+	border-radius: 999px;
+	background: #4b5323;
+	color: #fff;
+	font-family: "Inter 18pt", "Inter", sans-serif;
+	font-size: .85rem;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.kafhuset-events__all:hover,
+.kafhuset-events__all:focus-visible {
+	background: #39401a;
+	color: #fff;
+}
+
+.kafhuset-events__list {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 1.25rem;
+}
+
+.kafhuset-event {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	padding: .85rem .85rem 1rem;
+	border-radius: .9rem;
+	background: #d8c2ad;
+	color: #2b211a;
+}
+
+.kafhuset-event__image {
+	display: block;
+	width: 100%;
+	height: 9.5rem;
+	margin-bottom: .75rem;
+	border-radius: .65rem;
+	background: #faf9f7;
+	object-fit: cover;
+}
+
+.kafhuset-event__image--placeholder {
+	object-fit: contain;
+	padding: .65rem;
+}
+
+.kafhuset-event__title {
+	margin: 0 0 .35rem;
+	font-family: "Inter 18pt", "Inter", sans-serif;
+	font-size: 1.05rem;
+	font-weight: 700;
+	color: #2b211a;
+}
+
+.kafhuset-event__description {
+	margin: 0 0 .75rem;
+	font-family: "Inter", sans-serif;
+	font-size: .85rem;
+	line-height: 1.45;
+	color: #3d3027;
+}
+
+.kafhuset-event__date {
+	margin-top: auto;
+	margin-bottom: 0;
+	font-family: "Inter 18pt", "Inter", sans-serif;
+	font-size: .8rem;
+	font-weight: 700;
+	color: #2b211a;
+}
+
+@media (min-width: 768px) {
+	.kafhuset-events {
+		padding: 3rem 2rem 3.5rem;
+	}
+
+	.kafhuset-events__header {
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+		margin-bottom: 1.5rem;
+	}
+
+	.kafhuset-events__title {
+		font-size: 2.35rem;
+	}
+
+	.kafhuset-events__list {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 1.75rem;
+	}
+
+	.kafhuset-event {
+		padding: 1rem 1rem 1.25rem;
+	}
+
+	.kafhuset-event__image {
+		height: 11.5rem;
+		margin-bottom: .9rem;
+	}
+
+	.kafhuset-event__title {
+		font-size: 1.1rem;
+	}
+
+	.kafhuset-event__description {
+		font-size: .82rem;
+	}
+
+	.kafhuset-event__date {
+		font-size: .78rem;
+	}
+}

@@ -55,7 +55,7 @@ include "includes/navbar.php";
 
     <section class="kafhuset-cookie" aria-labelledby="kafhuset-cookie-title">
         <div class="kafhuset-cookie__inner">
-            <img class="kafhuset-cookie__image" src="img/illustations/cake.svg" alt="Månedens hjemmebagte cookie">
+            <img class="kafhuset-cookie__image" src="img/cafeKaf/Cookie.jpg" alt="Månedens hjemmebagte cookie">
             <div class="kafhuset-cookie__copy">
                 <h2 class="kafhuset-cookie__title" id="kafhuset-cookie-title">Månedens cookie</h2>
                 <p class="kafhuset-cookie__description">
@@ -63,6 +63,38 @@ include "includes/navbar.php";
                     Vi lover ikke, at du kan nøjes med én!
                 </p>
                 <a class="kafhuset-cookie__more" href="menukort.php">Se mere</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="kafhuset-events" aria-labelledby="kafhuset-events-title">
+        <div class="kafhuset-events__inner">
+            <header class="kafhuset-events__header">
+                <h2 class="kafhuset-events__title" id="kafhuset-events-title">Kommende events</h2>
+                <a class="kafhuset-events__all" href="events.php">Se alle events <span aria-hidden="true">→</span></a>
+            </header>
+
+            <div class="kafhuset-events__list">
+                <article class="kafhuset-event">
+                    <img class="kafhuset-event__image" src="img/cafeKaf/MurderMystery2.jpg" alt="Stemningsbillede til Murder Mystery 2">
+                    <h3 class="kafhuset-event__title">Murder Mystery 2</h3>
+                    <p class="kafhuset-event__description">En lokal bogklub mødes for at fejre udgivelsen af deres forfærdelige mysterium. Men da de skåler, falder formanden om. Hendes egen bog viser sig nemlig at være baseret på medlemmernes hemmeligheder.</p>
+                    <p class="kafhuset-event__date">28 December - KL 19.00 - 21.00</p>
+                </article>
+
+                <article class="kafhuset-event">
+                    <img class="kafhuset-event__image kafhuset-event__image--placeholder" src="img/illustations/coffeeCupBrown.svg" alt="">
+                    <h3 class="kafhuset-event__title">Event kommer senere</h3>
+                    <p class="kafhuset-event__description">Informationen om eventet og datoen kommer senere.</p>
+                    <p class="kafhuset-event__date">[Dato] - KL [TID]</p>
+                </article>
+
+                <article class="kafhuset-event">
+                    <img class="kafhuset-event__image kafhuset-event__image--placeholder" src="img/illustations/coffeeCupBrown.svg" alt="">
+                    <h3 class="kafhuset-event__title">Event kommer senere</h3>
+                    <p class="kafhuset-event__description">Informationen om eventet og datoen kommer senere.</p>
+                    <p class="kafhuset-event__date">[Dato] - KL [TID]</p>
+                </article>
             </div>
         </div>
     </section>
