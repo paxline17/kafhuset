@@ -27,7 +27,25 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 @import "bootstrapComponents";
 
-.kafhuset-navbar__booking { border-radius: 24px; }
+.kafhusetNavbarBooking {
+	border-radius: 24px;
+}
+
+.footer-logo {
+	height: 48px;
+	width: auto;
+}
+
+.footer-coffee {
+	max-width: 6rem;
+}
+
+body {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	font-family: "Inter", sans-serif;
+}
 
 @font-face {
 	font-family: "Caveat";
