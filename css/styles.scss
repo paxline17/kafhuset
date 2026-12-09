@@ -28,3 +28,25 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 @import "bootstrapComponents";
 
 .kafhuset-navbar__booking { border-radius: 24px; }
+
+.kafhuset-hero {
+	width: 100%;
+	height: 65svh;
+	min-height: 24rem;
+	max-height: 52rem;
+	overflow: hidden;
+}
+
+.kafhuset-hero__image {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+}
+
+@media (min-width: 768px) {
+	.kafhuset-hero {
+		height: 75vh;
+	}
+}

@@ -27,6 +27,12 @@ require "settings/init.php";
 include "includes/navbar.php";
 ?>
 
+<main>
+    <section class="kafhuset-hero" aria-label="KAF café">
+        <img class="kafhuset-hero__image" src="img/cafeKaf/leftSide.jpg" alt="Indretningen i KAF café">
+    </section>
+</main>
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
