@@ -76,17 +76,42 @@
         {
           "name": "SIRUP",
           "description": "Tilføj en smag til din kaffe.",
-          "price": "3 kr"
+          "price": "3 Kr"
         },
         {
-          "name": "",
-          "description": "",
-          "price": ""
+          "name": "HAVERE",
+          "description": "Havredrik i stedet for mælk.",
+          "price": "3 Kr"
         },
         {
-          "name": "",
-          "description": "",
-          "price": ""
+          "name": "MÆLK",
+          "description": "En ekstra skvæt mælk i koppen.",
+          "price": "5 Kr"
+        },
+        {
+          "name": "FLØDESKUM",
+          "description": "En luftig top på din kakao eller kaffe.",
+          "price": "5 Kr"
+        },
+        {
+          "name": "BMO",
+          "description": "Bolle med ost, lavet af os hver dag.",
+          "price": "30 Kr"
+        },
+        {
+          "name": "SANDWICH",
+          "description": "Nysmurt sandwich, perfekt til frokosten.",
+          "price": "52 Kr"
+        },
+        {
+          "name": "BAGVÆRK",
+          "description": "Dagens hjemmebagte bagværk.",
+          "price": "20 Kr"
+        },
+        {
+          "name": "COOKIE",
+          "description": "Hjemmebagt cookie, lun og sprød.",
+          "price": "10 Kr"
         }
       ]
     }
