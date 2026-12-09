@@ -46,7 +46,7 @@ include "includes/navbar.php";
                 <h2 class="handwritten display-5 mb-3">Hvordan blev KAF til?</h2>
                     <p class="small lh-lg">KAF startede som en drøm om et sted, hvor man kunne mødes over en kop kaffe og et stykke hjemmebagt kage. Med mange timers arbejde og et hus fuld af potentiale blev drømmen langsomt til virkelighed. Hver en krog er indrettet med omtanke, så alle kan føle sig hjemme.</p>
                     </div>
-            <img src="img/cafeKaf/renovering.jpg" alt="renovering" class="w-100 rounded-4" style="aspect-ratio:16/9;object-fit:cover;min-width:0">
+            <img src="img/cafeKaf/ladder.jpg" alt="renovering" class="w-100 rounded-4" style="aspect-ratio:16/9;object-fit:cover;min-width:0">
         </div>
 
         <div class="container d-flex flex-column-reverse flex-lg-row align-items-center gap-5">
@@ -61,22 +61,39 @@ include "includes/navbar.php";
     <div class="bg-dark-brown text-white py-5">
         <div class="container">
             <h2 class="handwritten fs-1 mb-4">Det vi tror på</h2>
-            <div class="row g-3 id="beliefs"></div>
+            <div class="row g-3" id="beliefs"></div>
     </div>
-        </section>
     </section>
-
 </main>
-
-
-
-
 
 <?php
 include "includes/footer.php";
 ?>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    const beliefs = [
+        { title: 'God kaffe', text: 'Nybrygget og lavet med omtanke, kop efter kop' },
+        { title: 'Godt bagværk', text: 'Hjemmebagt kage, der smager af kærlighed' },
+        { title: 'Gammeldags hygge', text: 'Tid til at sætte sig ned og nyde øjeblikket' },
+        { title: 'Fællesskab', text: 'Et sted hvor alle er velkomne omkring bordet' }
+    ];
+
+    document.getElementById('beliefs').innerHTML = beliefs.map((b, i) => `
+        <div class="col-12 col-lg-3">
+            <div class="card bg-white border-0 rounded-3 h-100 p-3 flex-row gap-3 align-items-start">
+                <span class="badge rounded-circle bg-light-gray text-dark flex-shrink-0 d-flex align-items-center justify-content-center" style="width:1.6rem;height:1.6rem">0${i + 1}</span>
+                <div>
+                    <h3 class="fs-6 fw-semibold mb-1">${b.title}</h3>
+                    <p class="small text-body-secondary mb-0">${b.text}</p>
+                </div>
+            </div>
+        </div>`).join('');
+
+</script>
+
+
+
 </body>
 </html>
 
