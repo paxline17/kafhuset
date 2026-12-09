@@ -40,7 +40,7 @@ include "includes/navbar.php";
     </div>
 </section>
 
-    <section class="py 5">
+    <section class="py-5">
         <div class="container d-flex flex-column flex-lg-row align-items-center gap-5 mb-5">
             <div class="w-100">
                 <h2 class="handwritten display-5 mb-3">Hvordan blev KAF til?</h2>
@@ -49,6 +49,21 @@ include "includes/navbar.php";
             <img src="img/cafeKaf/renovering.jpg" alt="renovering" class="w-100 rounded-4" style="aspect-ratio:16/9;object-fit:cover;min-width:0">
         </div>
 
+        <div class="container d-flex flex-column-reverse flex-lg-row align-items-center gap-5">
+        <img src="img/cafeKaf/clara.png" alt="Clara står ved disken i KAF" class="w-100 rounded-4" style="aspect-ratio:4/3;object-fit:cover;min-width:0">
+        <div class="w-100">
+            <h2 class="handwritten display-5 mb-3">Menneskerne bag KAF Huset</h2>
+            <p class="small lh-lg">Bag KAF huset står Clara, som bager, brygger og tager imod jer med et smil hver dag.</p>
+        </div>
+    </div>
+    </section>
+
+    <div class="bg-dark-brown text-white py-5">
+        <div class="container">
+            <h2 class="handwritten fs-1 mb-4">Det vi tror på</h2>
+            <div class="row g-3 id="beliefs"></div>
+    </div>
+        </section>
     </section>
 
 </main>
