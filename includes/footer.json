@@ -1,0 +1,16 @@
+{
+  "tagline": "Hvor hverdagen får lov til at gå lidt langsommere.",
+  "address": "Jernbanegade 17A, st.,\n4800 Nykøbing Falster",
+  "phone": "+45 31 78 30 66",
+  "phone_link": "+4531783066",
+  "opening_hours": [
+    { "day": "Mandag – Fredag:", "time": "10:00 – 17:00" },
+    { "day": "Lørdag:", "time": "09:00 – 14:00" },
+    { "day": "Søndag:", "time": "Lukket" }
+  ],
+  "social": [
+    { "label": "kafhuset", "url": "https://www.facebook.com/", "icon": "bi-facebook" },
+    { "label": "Kaf Huset", "url": "https://www.instagram.com/", "icon": "bi-instagram" },
+    { "label": "kaf.huset", "url": "https://www.tiktok.com/", "icon": "bi-tiktok" }
+  ]
+}
