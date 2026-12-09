@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "id": "murder-mystery-2",
+      "title": "Murder Mystery 2",
+      "status": "upcoming",
+      "date": "2026-12-28",
+      "time": {
+        "start": "19:00",
+        "end": "21:00"
+      },
+      "location": "KAF HUSET",
+      "price": {
+        "amount": 179,
+        "currency": "DKK"
+      },
+      "image": "img/events/murder-mystery-2.jpg",
+      "cardText": "En lokal bogklub mødes for at fejre udgivelsen af deres vens nye krimi. Men da skålerne løftes, forsvinder den omtalte forfatter, og sporene peger i flere retninger.",
+      "description": "En hyggelig aften bliver til et mysterium, da en forfatter forsvinder midt under bogklubbens fejring. Følg sporene, tal med de andre gæster, og se, om du kan gennemskue, hvad der er sket. Du får tilsendt din rolle inden arrangementet, så du kan nå at sætte dig ind i den. Det er frivilligt at klæde sig ud, men du er meget velkommen til at gøre aftenen ekstra festlig.",
+      "ticketLabel": "Køb billet"
+    },
+    {
+      "id": "kommende-event-1",
+      "title": "Flere events på vej",
+      "status": "announced",
+      "date": null,
+      "time": null,
+      "location": "KAF HUSET",
+      "price": null,
+      "image": null,
+      "cardText": "Vi planlægger nye oplevelser i KAF HUSET. Kig snart forbi igen, så deler vi alle detaljer.",
+      "description": "Der er flere hyggelige arrangementer på vej til KAF HUSET. Program, dato og billetinformation bliver offentliggjort her, så snart det er klar.",
+      "ticketLabel": null
+    },
+    {
+      "id": "kommende-event-2",
+      "title": "Flere events på vej",
+      "status": "announced",
+      "date": null,
+      "time": null,
+      "location": "KAF HUSET",
+      "price": null,
+      "image": null,
+      "cardText": "Nye stunder med plads til fællesskab og hygge er på vej. Vi glæder os til snart at fortælle mere.",
+      "description": "Vi arbejder på endnu et arrangement, hvor der er tid til at mødes og nyde en hyggelig stund sammen. Mere information om indhold og tilmelding følger snart.",
+      "ticketLabel": null
+    }
+  ],
+  "pastEvents": [
+    {
+      "id": "maanedens-cookie",
+      "title": "Månedens cookie",
+      "status": "past",
+      "date": null,
+      "time": null,
+      "location": "KAF HUSET",
+      "price": null,
+      "image": "img/events/maanedens-cookie.jpg",
+      "cardText": "Hver måned byder på en ny hjemmebagt cookie. Kig forbi KAF HUSET og smag månedens variant.",
+      "description": "Månedens cookie er en lille anledning til at forkæle sig selv med noget hjemmebagt. Vi skifter variant løbende og bruger sæsonens smage som inspiration. Arrangementet er afsluttet, men der kommer løbende nye cookies på menuen.",
+      "ticketLabel": null
+    }
+  ]
+}
