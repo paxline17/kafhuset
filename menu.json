@@ -1,0 +1,44 @@
+{
+  "sections": [
+    {
+      "name": "Drikkevare",
+      "items": [
+        {
+          "name": "BAR KAF",
+          "description": "Klassisk bryg, ren og enkel, som kaffe smager bedst.",
+          "price": "40 kr"
+        },
+        {
+          "name": "",
+          "description": "",
+          "price": ""
+        },
+        {
+          "name": "",
+          "description": "",
+          "price": ""
+        }
+      ]
+    },
+    {
+      "name": "Ekstra",
+      "items": [
+        {
+          "name": "SIRUP",
+          "description": "Tilføj en smag til din kaffe.",
+          "price": "3 kr"
+        },
+        {
+          "name": "",
+          "description": "",
+          "price": ""
+        },
+        {
+          "name": "",
+          "description": "",
+          "price": ""
+        }
+      ]
+    }
+  ]
+}
