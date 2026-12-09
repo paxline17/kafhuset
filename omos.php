@@ -7,7 +7,6 @@
 
     <meta name="robots" content="All">
     <meta name="author" content="KAF Huset">
-    <meta name="author" content="Udgiver">
     <meta name="copyright" content="Information om copyright">
 
     <link href="css/styles.css" rel="stylesheet" type="text/css">
@@ -28,6 +27,31 @@
 include "includes/navbar.php";
 ?>
 
+
+<main>
+<section class="bg-dark-brown text-white py-5">
+    <div class="container d-flex flex-column flex-lg-row align-items-center gap-5">
+        <div class="w-100">
+            <p class="small mb-3">Om os</p>
+            <h1 class="handwritten display-3">Et hus med plads til hygge</h1>
+            <p class="small mt-3 mb-0">Her er der plads til kaffe, kage og gode samtaler.</p>
+        </div>
+        <img src="img/cafeKaf/couch.jpg" alt="KAF sofa" class="w-100 rounded-4" style="aspect-ratio:3/2;object-fit:cover;min-width:0">
+    </div>
+</section>
+
+    <section class="py 5">
+        <div class="container d-flex flex-column flex-lg-row align-items-center gap-5 mb-5">
+            <div class="w-100">
+                <h2 class="handwritten display-5 mb-3">Hvordan blev KAF til?</h2>
+                    <p class="small lh-lg">KAF startede som en drøm om et sted, hvor man kunne mødes over en kop kaffe og et stykke hjemmebagt kage. Med mange timers arbejde og et hus fuld af potentiale blev drømmen langsomt til virkelighed. Hver en krog er indrettet med omtanke, så alle kan føle sig hjemme.</p>
+                    </div>
+            <img src="img/cafeKaf/renovering.jpg" alt="renovering" class="w-100 rounded-4" style="aspect-ratio:16/9;object-fit:cover;min-width:0">
+        </div>
+
+    </section>
+
+</main>
 
 
 
