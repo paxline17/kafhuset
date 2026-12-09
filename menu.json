@@ -6,17 +6,67 @@
         {
           "name": "BAR KAF",
           "description": "Klassisk bryg, ren og enkel, som kaffe smager bedst.",
-          "price": "40 kr"
+          "price": "40 Kr"
         },
         {
-          "name": "",
-          "description": "",
-          "price": ""
+          "name": "LIL STÆRK",
+          "description": "En lille kop med ekstra kant til dig, der kan lide det kraftigt.",
+          "price": "40 Kr"
         },
         {
-          "name": "",
-          "description": "",
-          "price": ""
+          "name": "BJARNE",
+          "description": "En Long Dark, den laves ved at hælde espresso oven på varmt vand.",
+          "price": "40 Kr"
+        },
+        {
+          "name": "50/50",
+          "description": "Halvt kaffe og halvt varm mælk, blød og lun.",
+          "price": "45 Kr"
+        },
+        {
+          "name": "KAFCHINO",
+          "description": "Vores version af cappuccino med espresso, varm mælk og luftigt skum.",
+          "price": "45 Kr"
+        },
+        {
+          "name": "KAF LAT",
+          "description": "Espresso med cremet dampet mælk og et let lag skum.",
+          "price": "45 Kr"
+        },
+        {
+          "name": "KAF MÆ MÆLK",
+          "description": "Kaffe med et godt skud varm mælk.",
+          "price": "45 Kr"
+        },
+        {
+          "name": "SKI KOLD LAT",
+          "description": "Iskold latte med espresso, kold mælk og masser af is.",
+          "price": "49 Kr"
+        },
+        {
+          "name": "SKI KOLD KAF",
+          "description": "Kold kaffe serveret over is, frisk og læskende.",
+          "price": "49 Kr"
+        },
+        {
+          "name": "VARM KAKAO",
+          "description": "Cremet varm kakao, der varmer helt ind i hjertet.",
+          "price": "49 KR"
+        },
+        {
+          "name": "CHAI LAT",
+          "description": "Krydret chai med cremet dampet mælk.",
+          "price": "49 Kr"
+        },
+        {
+          "name": "TE",
+          "description": "Vælg mellem vores udvalg af te.",
+          "price": "25 Kr"
+        },
+        {
+          "name": "CHOKO KAF",
+          "description": "Kaffe med chokolade, en sød og lun favorit.",
+          "price": "45 Kr"
         }
       ]
     },
