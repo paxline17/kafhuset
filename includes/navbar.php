@@ -24,7 +24,7 @@
                     <li class="nav-item"><a class="nav-link text-dark py-3 border-bottom border-light-gray" href="om-kaf.php">Om KAF</a></li>
                     <li class="nav-item"><a class="nav-link text-dark py-3 border-bottom border-light-gray" href="kontakt.php">Kontakt</a></li>
                     <li class="nav-item d-grid py-3">
-                        <a class="btn btn-olive-green text-white fw-semibold kafhuset-navbar__booking" href="book-bord.php">Book Bord</a>
+                        <a class="btn btn-olive-green text-white fw-semibold kafhusetNavbarBookingooking" href="book-bord.php">Book Bord</a>
                     </li>
                 </ul>
             </div>
@@ -37,7 +37,7 @@
             <a class="nav-link text-white" href="selskaber.php">Selskaber</a>
             <a class="nav-link text-white" href="om-kaf.php">Om KAF</a>
             <a class="nav-link text-white" href="kontakt.php">Kontakt</a>
-            <a class="btn btn-olive-green text-white fw-semibold kafhuset-navbar__booking px-4 py-2" href="book-bord.php">Book Bord</a>
+            <a class="btn btn-olive-green text-white fw-semibold kafhusetNavbarBookingooking px-4 py-2" href="book-bord.php">Book Bord</a>
         </div>
     </div>
 </nav>
