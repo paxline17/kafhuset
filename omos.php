@@ -40,6 +40,16 @@ include "includes/navbar.php";
     </div>
 </section>
 
+    <section class="py 5">
+        <div class="container d-flex flex-column flex-lg-row align-items-center gap-5 mb-5">
+            <div class="w-100">
+                <h2 class="handwritten display-5 mb-3">Hvordan blev KAF til?</h2>
+                    <p class="small lh-lg">KAF startede som en drøm om et sted, hvor man kunne mødes over en kop kaffe og et stykke hjemmebagt kage. Med mange timers arbejde og et hus fuld af potentiale blev drømmen langsomt til virkelighed. Hver en krog er indrettet med omtanke, så alle kan føle sig hjemme.</p>
+                    </div>
+            <img src="img/cafeKaf/renovering.jpg" alt="renovering" class="w-100 rounded-4" style="aspect-ratio:16/9;object-fit:cover;min-width:0">
+        </div>
+
+    </section>
 
 </main>
 
