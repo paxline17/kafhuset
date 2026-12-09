@@ -9,8 +9,8 @@
     { "day": "Søndag:", "time": "Lukket" }
   ],
   "social": [
-    { "label": "kafhuset", "url": "https://www.facebook.com/", "icon": "bi-facebook" },
-    { "label": "Kaf Huset", "url": "https://www.instagram.com/", "icon": "bi-instagram" },
-    { "label": "kaf.huset", "url": "https://www.tiktok.com/", "icon": "bi-tiktok" }
+    { "label": "kafhuset", "url": "https://www.facebook.com/p/Kaf-Huset-61595494290360/", "icon": "bi-facebook" },
+    { "label": "Kaf Huset", "url": "https://www.instagram.com/kafhuset/", "icon": "bi-instagram" },
+    { "label": "kaf.huset", "url": "https://www.tiktok.com/@kaf.huset", "icon": "bi-tiktok" }
   ]
 }

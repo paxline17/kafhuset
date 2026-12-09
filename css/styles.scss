@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
 // 1. Include functions first (so you can manipulate colors, SVGs, calc, etc)
 @import "../node_modules/bootstrap/scss/functions";
 
@@ -31,31 +33,18 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	border-radius: 24px;
 }
 
-.kafhuset-footer {
-	line-height: 1.35;
+.footer-logo {
+	height: 48px;
+	width: auto;
+}
 
-	&__wordmark {
-		font-size: clamp(2.5rem, 8vw, 4.5rem);
-		font-weight: 300;
-		letter-spacing: -0.08em;
-		line-height: 0.9;
-	}
+.footer-coffee {
+	max-width: 6rem;
+}
 
-	&__tagline {
-		max-width: 13rem;
-	}
-
-	&__coffee {
-		width: clamp(4.5rem, 10vw, 6.5rem);
-		height: auto;
-	}
-
-	a {
-		text-decoration: none;
-
-		&:hover,
-		&:focus-visible {
-			text-decoration: underline;
-	}
-	}
+body {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	font-family: "Inter", sans-serif;
 }
