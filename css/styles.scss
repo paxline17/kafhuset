@@ -56,6 +56,22 @@ body {
 }
 
 @font-face {
+	font-family: "Caveat";
+	src: url("../fonte/caveat.regular.ttf") format("truetype");
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Inter";
+	src: url("../fonte/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+@font-face {
 	font-family: "Inter 18pt";
 	src: url("../fonte/static/Inter_18pt-SemiBold.ttf") format("truetype");
 	font-style: normal;
@@ -75,9 +91,72 @@ body {
 .kafhuset-home__more { display: inline-flex; min-height: 2.65rem; align-items: center; justify-content: center; margin-top: .9rem; padding: .55rem 1rem; border-radius: 999px; background: #4b5323; color: #fff; font-family: "Inter 18pt", sans-serif; font-size: .875rem; font-weight: 600; }
 .kafhuset-home__more:hover, .kafhuset-home__more:focus-visible { background: #39401a; color: #fff; }
 
-@media (min-width: 768px) {
-	.kafhuset-home__hero { aspect-ratio: 2.1 / 1; max-height: 38rem; }
-	.kafhuset-home__menu { padding: 1rem 2rem 2.5rem; }
-	.kafhuset-home__title { font-size: 1.8rem; }
-	.kafhuset-home__items li { min-height: 3.4rem; font-size: 1rem; }
+.menuPage {
+	background: #f9f9f9;
+	color: #101010;
 }
+
+.menuHeader {
+	background: #5c3f2d;
+	color: #fff;
+}
+
+.menuTitle {
+	font-family: "Caveat", cursive;
+	font-weight: 400;
+	line-height: 1.2;
+}
+
+.menuContent {
+	max-width: 1216px;
+}
+
+.menuSectionTitle {
+	margin: 0 0 6px;
+	padding: 0 2px 3px;
+	border-bottom: 1px solid #aa978b;
+	font-family: "Caveat", cursive;
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 1.25;
+}
+
+.menuItems {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.menuItem {
+	min-width: 0;
+	padding: 8px 2px 9px;
+	border-bottom: 1px solid #d1cbc8;
+}
+
+.menuItemTopline {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.menuItemName,
+.menuItemPrice {
+	font-family: "Inter", sans-serif;
+	font-size: 13px;
+	font-weight: 500;
+	line-height: 1.35;
+}
+
+.menuItemPrice {
+	flex: 0 0 auto;
+	white-space: nowrap;
+}
+
+.menuItemDescription {
+	margin-top: 3px;
+	font-family: "Inter", sans-serif;
+	font-size: 10px;
+	font-weight: 400;
+	line-height: 1.45;
+}
+
