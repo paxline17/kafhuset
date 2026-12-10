@@ -31,7 +31,24 @@ include "includes/navbar.php";
     <section class="py-5">
         <div class="container d-flex flex-column flex-lg-row gap-5">
 
+            <div class="w-100">
+                <h1 class="handwritten display-4 mb-3">Kontakt</h1>
+                <p class="small lh-lg">Har du spørgsmål, eller vil du booke bord eller selskab? Skriv til os, ring eller kig forbi. Vi glæder os til at høre fra dig.</p>
+                <hr>
+                <h2 class="fs-5 fw-bold mt-4 mb-3">Find os</h2>
+                <p class="small d-flex gap-2 mb-2">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <span>Jernbanegade 17A, st.,<br>4800 Nykøbing Falster</span>
+                </p>
+                <p class="small d-flex gap-2 mb-0">
+                    <i class="bi bi-telephone-fill"></i>
+                    <span>+45 31 78 30 66</span>
+                </p>
+            </div>
 
+            <div class="w-100 bg-sand rounded-4 p-4">
+                <h2 class="fs-4 fw-bold">Skriv til os</h2>
+                <p class="small mb-4">Udfyld formularen, så vender vi tilbage.</p>
 
 
 </main>
