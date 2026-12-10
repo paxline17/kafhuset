@@ -312,6 +312,218 @@ body {
 	font-weight: 700;
 }
 
+.calendarGrid {
+	display: grid;
+	grid-template-columns: repeat(7, minmax(0, 1fr));
+	gap: 4px;
+}
+
+.calendarWeek {
+	text-align: center;
+	font-size: 10px;
+}
+
+.calendarDay {
+	display: grid;
+	min-width: 0;
+	aspect-ratio: 1;
+	place-items: center;
+	border: 0;
+	border-radius: 8px;
+	background: transparent;
+	color: #101010;
+	font-size: 12px;
+}
+
+.calendarDay.calendarHasEvent {
+	background: #101010;
+	color: #fff;
+	font-weight: 700;
+}
+
+.pastEventImage {
+	width: 76px;
+	height: 76px;
+	flex: 0 0 76px;
+	object-fit: cover;
+}
+
+.pastEventInfo {
+	min-width: 0;
+}
+
+.eventModalContent {
+	display: flex;
+	height: 100vh;
+	max-height: 100vh;
+	flex-direction: column;
+	border: 0;
+	border-radius: 0;
+	overflow: hidden;
+}
+
+.eventModalBar {
+	display: flex;
+	height: 64px;
+	align-items: center;
+	justify-content: flex-end;
+	padding: 8px 16px;
+}
+
+.eventModalLayout {
+	display: flex;
+	min-height: 0;
+	flex: 1;
+	flex-direction: column;
+	overflow-y: auto;
+}
+
+.eventModalPhoto {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	flex: 0 0 auto;
+	background: #d1cbc8;
+}
+
+.eventModalPhoto img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.eventModalDetails {
+	display: flex;
+	flex-direction: column;
+	background: #f9f9f9;
+	color: #3d3027;
+}
+
+.eventModalCopy {
+	padding: 16px;
+}
+
+.eventModalCopy p {
+	line-height: 1.55;
+}
+
+.eventModalDescription {
+	margin-top: 4px;
+}
+
+.eventModalTitle {
+	margin: 0 0 8px;
+	font-family: "Inter", sans-serif;
+	font-size: 28px;
+	font-weight: 700;
+}
+
+.eventModalFacts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 20px;
+	margin: 12px 0;
+	padding: 12px 0;
+	border-block: 1px solid #d1cbc8;
+	font-size: 14px;
+}
+
+.eventModalBooking {
+	margin-top: auto;
+	padding: 16px;
+}
+
+.eventModalBookingTop {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 12px;
+}
+
+.eventModalQuantity {
+	display: flex;
+	min-width: 96px;
+	align-items: center;
+	justify-content: space-between;
+	border-radius: 999px;
+}
+
+.eventModalQuantity button {
+	width: 32px;
+	border: 0;
+	background: transparent;
+	color: #fff;
+	font-weight: 700;
+}
+
+@media (min-width: 768px) {
+	.calendarGrid {
+		gap: 8px;
+	}
+
+	.calendarWeek {
+		font-size: 11px;
+	}
+
+	.pastEventImage {
+		width: 88px;
+		height: 72px;
+		flex-basis: 88px;
+	}
+
+	.eventModalDialog {
+		width: 95%;
+		max-width: 1000px;
+		margin: auto;
+	}
+
+	.eventModalContent {
+		height: auto;
+		max-height: 90vh;
+		border-radius: 16px;
+		background: #eaded2;
+	}
+
+	.eventModalBar {
+		position: absolute;
+		top: 8px;
+		right: 8px;
+		z-index: 1;
+		height: auto;
+		padding: 0;
+		background: transparent !important;
+	}
+
+	.eventModalLayout {
+		display: grid;
+		max-height: 90vh;
+		grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+		overflow: hidden;
+	}
+
+	.eventModalPhoto {
+		min-height: 448px;
+		height: 100%;
+		aspect-ratio: auto;
+	}
+
+	.eventModalDetails {
+		min-height: 0;
+		overflow-y: auto;
+		padding-top: 28px;
+	}
+
+	.eventModalCopy {
+		padding: 16px 20px;
+	}
+
+	.eventModalBooking {
+		margin: 0 20px 20px;
+		border-radius: 14px;
+	}
+}
+
 .menuContent {
 	max-width: 1216px;
 }
