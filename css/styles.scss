@@ -566,3 +566,437 @@ body {
 		font-size: .78rem;
 	}
 }
+
+@font-face {
+	font-family: Caveat;
+	src: url('../fonte/caveat.bold.ttf') format('truetype');
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: InterKaf;
+	src: url('../fonte/static/Inter_18pt-Regular.ttf') format('truetype');
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+}
+
+.parties-page {
+	--party-ink: #543B2B;
+	--party-paper: #F9F8F7;
+	color: var(--party-ink);
+	font-family: InterKaf, Arial, sans-serif;
+	overflow-x: hidden;
+}
+
+.parties-hero {
+	background: var(--party-paper);
+	padding: 2.5rem 1.2rem 3rem;
+}
+
+.parties-hero__inner {
+	max-width: 75rem;
+	margin: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.parties-copy__eyebrow {
+	font-size: 0.9rem;
+	font-weight: 700;
+	color: #5C3F2D;
+	margin: 0 0 0.45rem;
+}
+
+.parties-copy__title {
+	font-family: Caveat, cursive;
+	font-size: clamp(2.8rem, 11vw, 3.5rem);
+	font-weight: 700;
+	color: #5C3F2D;
+	line-height: 0.95;
+	margin: 0 0 0.75rem;
+}
+
+.parties-copy__text {
+	font-size: 0.95rem;
+	line-height: 1.45;
+	color: #5C3F2D;
+	margin: 0;
+	max-width: 28rem;
+}
+
+.parties-photos {
+	display: block;
+}
+
+.parties-photos img {
+	display: block;
+	width: 100%;
+	height: 14rem;
+	object-fit: cover;
+	border-radius: 1.25rem;
+}
+
+.parties-photos img:not(:first-child) {
+	display: none;
+}
+
+.parties-benefits {
+	background: var(--party-ink);
+	color: #fff;
+	padding: 2.2rem 1.25rem 3rem;
+}
+
+.parties-benefits__inner {
+	max-width: 75rem;
+	margin: auto;
+}
+
+.parties-benefits__title {
+	font-family: Caveat, cursive;
+	font-size: 2.25rem;
+	line-height: 1.1;
+	text-align: center;
+	margin: 0 0 2rem;
+	color: #fff;
+}
+
+.parties-benefits__list {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.75rem 1rem;
+}
+
+.parties-benefit {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	gap: 0.75rem;
+	font-size: 0.8rem;
+	line-height: 1.35;
+}
+
+.parties-benefit img {
+	width: 3.4rem;
+	height: 3.4rem;
+	object-fit: contain;
+}
+
+@media (min-width: 768px) {
+	.parties-hero {
+		padding: 4.5rem 3rem 5rem;
+	}
+
+	.parties-hero__inner {
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+		gap: 3rem;
+	}
+
+	.parties-copy {
+		flex: 0 1 45%;
+		padding-left: 1rem;
+	}
+
+	.parties-copy__eyebrow {
+		font-size: 0.95rem;
+		margin-bottom: 0.5rem;
+		color: #5C3F2D;
+	}
+
+	.parties-copy__title {
+		font-size: clamp(3.6rem, 5.5vw, 4.75rem);
+		line-height: 0.92;
+		max-width: 24rem;
+		margin-bottom: 1rem;
+		color: #5C3F2D;
+	}
+
+	.parties-copy__text {
+		font-size: 0.95rem;
+		line-height: 1.5;
+		color: #5C3F2D;
+	}
+
+	.parties-photos {
+		flex: 0 1 46%;
+		width: 46%;
+		transform: rotate(7deg);
+	}
+
+	.parties-photos img {
+		height: 21rem;
+		border-radius: 1.5rem;
+		box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+	}
+
+	.parties-benefits {
+		padding: 2.5rem 3rem 3.8rem;
+	}
+
+	.parties-benefits__title {
+		font-size: 2.9rem;
+		margin-bottom: 2.5rem;
+	}
+
+	.parties-benefits__list {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+		gap: 2rem;
+		justify-items: center;
+	}
+
+	.parties-benefit {
+		font-size: 0.8rem;
+		align-items: flex-start;
+		text-align: left;
+		max-width: 10.5rem;
+	}
+
+	.parties-benefit img {
+		width: 4rem;
+		height: 4rem;
+		align-self: center;
+		margin-bottom: 0.25rem;
+	}
+}
+
+@media (min-width: 1200px) {
+	.parties-photos img {
+		height: 24rem;
+	}
+}
+.parties-occasions {
+	background: var(--party-paper, #F9F8F7);
+	color: var(--party-ink, #543B2B);
+	padding: 3rem 1.25rem;
+}
+
+.parties-occasions__inner {
+	max-width: 75rem;
+	margin: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 2.5rem;
+}
+
+.parties-occasions__eyebrow {
+	font-size: 0.85rem;
+	font-weight: 700;
+	color: #5C3F2D;
+	margin: 0 0 0.4rem;
+}
+
+.parties-occasions__title {
+	font-family: Caveat, cursive;
+	font-size: clamp(2.6rem, 9vw, 3.6rem);
+	font-weight: 700;
+	color: #5C3F2D;
+	line-height: 0.95;
+	margin: 0 0 0.9rem;
+}
+
+.parties-occasions__intro {
+	font-size: 0.9rem;
+	line-height: 1.5;
+	color: #5C3F2D;
+	max-width: 28rem;
+	margin: 0 0 1.25rem;
+}
+
+.parties-occasions__list {
+	padding-left: 1.15rem;
+	margin: 0;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.45rem 2rem;
+	max-width: 26rem;
+	font-size: 0.88rem;
+	color: #5C3F2D;
+}
+
+.parties-occasions__photos {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 1.25rem;
+	align-items: start;
+}
+
+.parties-occasions__photos img {
+	display: block;
+	width: 100%;
+	object-fit: cover;
+	border-radius: 1.25rem;
+	box-shadow: 0 12px 26px rgba(0, 0, 0, 0.08);
+}
+
+.parties-occasions__photos img:first-child {
+	height: 16rem;
+	transform: rotate(-6deg);
+}
+
+.parties-occasions__photos img:last-child {
+	height: 18rem;
+	margin-top: 3rem;
+	transform: rotate(6deg);
+}
+
+.parties-booking {
+	background: var(--party-ink, #543B2B);
+	color: #fff;
+	padding: 3rem 1.25rem 4rem;
+}
+
+.parties-booking__inner {
+	max-width: 75rem;
+	margin: auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2rem;
+}
+
+.parties-booking__form {
+	width: 100%;
+	max-width: 44rem;
+	background: #D8C5AE;
+	color: #1f1f1f;
+	border-radius: 2rem;
+	padding: 2rem 1.5rem;
+}
+
+.parties-booking__title {
+	font-family: Caveat, cursive;
+	font-size: 2.35rem;
+	font-weight: 700;
+	line-height: 1;
+	margin: 0 0 0.35rem;
+	color: #5C3F2D;
+}
+
+.parties-booking__intro {
+	font-size: 0.85rem;
+	color: #5C3F2D;
+	margin: 0 0 1.35rem;
+}
+
+.parties-booking__fields {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 0.85rem;
+	margin-bottom: 0.85rem;
+}
+
+.parties-booking__form input,
+.parties-booking__form select,
+.parties-booking__form textarea {
+	width: 100%;
+	border: none;
+	border-radius: 999px;
+	background: #FBF9F6;
+	color: #1f1f1f;
+	font-family: InterKaf, Arial, sans-serif;
+	font-size: 0.85rem;
+	padding: 0.7rem 1.1rem;
+	outline: none;
+}
+
+.parties-booking__form textarea {
+	border-radius: 1.25rem;
+	min-height: 9.5rem;
+	resize: vertical;
+	margin-bottom: 1.1rem;
+}
+
+.parties-booking__submit {
+	width: 100%;
+	background: #555C2A;
+	color: #fff;
+	border: none;
+	border-radius: 999px;
+	padding: 0.75rem 1.5rem;
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	cursor: pointer;
+}
+
+.parties-booking__submit:hover {
+	background: #464c22;
+}
+
+.parties-booking__note {
+	font-family: Caveat, cursive;
+	font-size: 1.65rem;
+	color: #fff;
+	text-align: center;
+	margin: 0;
+	transform: rotate(-5deg);
+}
+
+@media (min-width: 768px) {
+	.parties-occasions {
+		padding: 5rem 3rem;
+	}
+
+	.parties-occasions__inner {
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+		gap: 4rem;
+	}
+
+	.parties-occasions__copy {
+		flex: 0 1 45%;
+		padding-left: 1rem;
+	}
+
+	.parties-occasions__title {
+		font-size: clamp(3.4rem, 5vw, 4.4rem);
+	}
+
+	.parties-occasions__photos {
+		flex: 0 1 45%;
+		gap: 1.5rem;
+	}
+
+	.parties-occasions__photos img:first-child {
+		height: 18.5rem;
+	}
+
+	.parties-occasions__photos img:last-child {
+		height: 21.5rem;
+		margin-top: 4rem;
+	}
+
+	.parties-booking {
+		padding: 4.5rem 3rem 5rem;
+	}
+
+	.parties-booking__inner {
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+		gap: 3rem;
+	}
+
+	.parties-booking__form {
+		flex: 0 1 62%;
+		padding: 2.25rem 2.25rem 2rem;
+	}
+
+	.parties-booking__fields {
+		grid-template-columns: 1fr 1fr;
+		gap: 0.9rem 1rem;
+	}
+
+	.parties-booking__note {
+		flex: 0 1 32%;
+		font-size: 1.85rem;
+	}
+}
