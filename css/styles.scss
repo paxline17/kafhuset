@@ -362,6 +362,13 @@ body {
 	overflow: hidden;
 }
 
+.ticketCheckout {
+	min-height: 0;
+	flex: 1;
+	overflow-y: auto;
+	background: #f9f9f9;
+}
+
 .eventModalBar {
 	display: flex;
 	height: 64px;

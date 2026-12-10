@@ -162,7 +162,7 @@ foreach (array_merge($upcomingEvents, $pastEvents) as $event) {
                     </button>
                 </div>
 
-                <div class="eventModalLayout">
+                <div class="eventModalLayout" id="eventDetailView">
                     <div class="eventModalPhoto">
                         <img id="eventModalImage" src="" alt="">
                     </div>
@@ -190,9 +190,105 @@ foreach (array_merge($upcomingEvents, $pastEvents) as $event) {
                                     <button type="button" id="eventQuantityUp" aria-label="Flere billetter">+</button>
                                 </div>
                             </div>
-                            <button type="button" class="btn btn-olive-green rounded-pill text-white w-100">
-                                Køb billet
+                            <button type="button" class="btn btn-olive-green rounded-pill text-white w-100" id="eventModalBuy">
+                                Køb
                             </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ticketCheckout d-none" id="ticketCheckout">
+                    <div class="container-fluid p-3 p-md-4">
+                        <button type="button" class="btn btn-link text-dark px-0 mb-2" id="checkoutBack">
+                            <i class="bi bi-arrow-left me-2"></i>Tilbage til event
+                        </button>
+
+                        <h2 class="h3 mb-4">Dine oplysninger</h2>
+
+                        <div class="row g-4">
+                            <div class="col-12 col-md-7">
+                                <form id="checkoutForm">
+                                    <div class="mb-3">
+                                        <label class="form-label" for="buyerName">Navn</label>
+                                        <input class="form-control" id="buyerName" name="buyerName" type="text" autocomplete="name">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label class="form-label" for="buyerEmail">E-mail</label>
+                                        <input class="form-control" id="buyerEmail" name="buyerEmail" type="text" autocomplete="email">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label class="form-label" for="buyerPhone">Telefon</label>
+                                        <input class="form-control" id="buyerPhone" name="buyerPhone" type="text" autocomplete="tel">
+                                    </div>
+
+                                    <fieldset class="mb-3">
+                                        <legend class="fs-6 fw-semibold">Betalingsmåde</legend>
+
+                                        <div class="row g-2 mb-3">
+                                            <div class="col-6">
+                                                <input class="btn-check" id="paymentCard" name="paymentMethod" type="radio" value="card" checked>
+                                                <label class="btn btn-outline-olive-green d-flex w-100 align-items-center justify-content-center gap-2" for="paymentCard">
+                                                    <i class="bi bi-credit-card"></i>
+                                                    <span>Kort</span>
+                                                </label>
+                                            </div>
+
+                                            <div class="col-6">
+                                                <input class="btn-check" id="paymentMobilePay" name="paymentMethod" type="radio" value="mobilePay">
+                                                <label class="btn btn-outline-olive-green d-flex w-100 align-items-center justify-content-center gap-2" for="paymentMobilePay">
+                                                    <i class="bi bi-phone"></i>
+                                                    <span>MobilePay</span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </fieldset>
+
+                                    <div id="cardPaymentFields">
+                                        <div class="mb-3">
+                                            <label class="form-label" for="cardName">Navn på kort</label>
+                                            <input class="form-control" id="cardName" name="cardName" type="text" placeholder="Navn som på kortet">
+                                        </div>
+
+                                        <div class="mb-3">
+                                            <label class="form-label" for="cardNumber">Kortnummer</label>
+                                            <input class="form-control" id="cardNumber" name="cardNumber" type="text" placeholder="1234 5678 9012 3456">
+                                        </div>
+
+                                        <div class="row g-3 mb-3">
+                                            <div class="col-6">
+                                                <label class="form-label" for="cardExpiry">Udløbsdato</label>
+                                                <input class="form-control" id="cardExpiry" name="cardExpiry" type="text" placeholder="MM/ÅÅ">
+                                            </div>
+                                            <div class="col-6">
+                                                <label class="form-label" for="cardCvc">CVC</label>
+                                                <input class="form-control" id="cardCvc" name="cardCvc" type="text" placeholder="CVC">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <button class="btn btn-olive-green rounded-pill text-white w-100" type="submit">
+                                        Betal
+                                    </button>
+                                </form>
+                            </div>
+
+                            <div class="col-12 col-md-5">
+                                <div class="bg-sand rounded-4 p-3 p-md-4 shadow-sm">
+                                    <div class="d-flex align-items-center gap-2 mb-3">
+                                        <h3 class="fs-5 fw-bold mb-0">
+                                            <span class="d-md-none">Din billet</span>
+                                            <span class="d-none d-md-inline">Din kurv</span>
+                                        </h3>
+                                    </div>
+                                    <p class="fw-semibold mb-2" id="checkoutEventName"></p>
+                                    <p class="mb-2" id="checkoutQuantity"></p>
+                                    <p class="text-secondary mb-3" id="checkoutUnitPrice"></p>
+                                    <hr>
+                                    <p class="fs-5 fw-bold mb-0" id="checkoutTotal"></p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -281,6 +377,32 @@ include "includes/footer.php";
 <script>
     const eventModal = document.getElementById("eventModal");
     const eventQuantity = document.getElementById("eventQuantity");
+    const eventDetailView = document.getElementById("eventDetailView");
+    const ticketCheckout = document.getElementById("ticketCheckout");
+    const checkoutForm = document.getElementById("checkoutForm");
+    const cardPaymentFields = document.getElementById("cardPaymentFields");
+    const eventModalBuy = document.getElementById("eventModalBuy");
+    let currentEventPrice = 0;
+
+    function updatePaymentFields() {
+        const cardSelected = document.getElementById("paymentCard").checked;
+
+        cardPaymentFields.classList.toggle("d-none", !cardSelected);
+        cardPaymentFields.querySelectorAll("input").forEach(function (input) {
+            input.disabled = !cardSelected;
+        });
+    }
+
+    function updateCheckoutSummary() {
+        const eventTitle = document.getElementById("eventModalTitle").textContent;
+        const quantity = Number(eventQuantity.textContent);
+        const totalPrice = currentEventPrice * quantity;
+
+        document.getElementById("checkoutEventName").textContent = eventTitle;
+        document.getElementById("checkoutQuantity").textContent = "Antal billetter: " + quantity;
+        document.getElementById("checkoutUnitPrice").textContent = currentEventPrice.toLocaleString("da-DK") + " kr pr. billet";
+        document.getElementById("checkoutTotal").textContent = "I alt: " + totalPrice.toLocaleString("da-DK") + " kr";
+    }
 
     eventModal.addEventListener("show.bs.modal", function (event) {
         const eventButton = event.relatedTarget;
@@ -308,6 +430,32 @@ include "includes/footer.php";
         eventImage.alt = eventData.eventTitle;
         eventPhoto.hidden = !eventData.eventImage;
         eventQuantity.textContent = "1";
+        currentEventPrice = Number(eventData.eventPrice) || 0;
+        eventModalBuy.disabled = currentEventPrice <= 0;
+        eventModalBuy.textContent = currentEventPrice > 0 ? "Køb" : "Billetter kommer senere";
+        eventDetailView.classList.remove("d-none");
+        ticketCheckout.classList.add("d-none");
+        checkoutForm.reset();
+        updatePaymentFields();
+    });
+
+    eventModalBuy.addEventListener("click", function () {
+        updateCheckoutSummary();
+        eventDetailView.classList.add("d-none");
+        ticketCheckout.classList.remove("d-none");
+    });
+
+    document.getElementById("checkoutBack").addEventListener("click", function () {
+        ticketCheckout.classList.add("d-none");
+        eventDetailView.classList.remove("d-none");
+    });
+
+    document.getElementById("paymentCard").addEventListener("change", updatePaymentFields);
+    document.getElementById("paymentMobilePay").addEventListener("change", updatePaymentFields);
+
+    checkoutForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        window.location.href = "404.php";
     });
 
     document.getElementById("eventQuantityDown").addEventListener("click", function () {
