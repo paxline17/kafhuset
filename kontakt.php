@@ -27,6 +27,14 @@
 include "includes/navbar.php";
 ?>
 
+<main>
+    <section class="py-5">
+        <div class="container d-flex flex-column flex-lg-row gap-5">
+
+
+
+
+</main>
 
 
 
