@@ -286,7 +286,8 @@ body {
 	line-height: 1.45;
 }
 
-.menuPage {
+.menuPage,
+.eventPage {
 	background: #f9f9f9;
 	color: #101010;
 }
@@ -296,10 +297,15 @@ body {
 	color: #fff;
 }
 
-.menuTitle {
+.menuTitle,
+.eventPage .eventTitle {
 	font-family: "Caveat", cursive;
 	font-weight: 400;
 	line-height: 1.2;
+}
+
+.eventPage .eventHeader p {
+	font-family: "Inter", sans-serif;
 }
 
 .menuContent {
