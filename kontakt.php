@@ -50,6 +50,38 @@ include "includes/navbar.php";
                 <h2 class="fs-4 fw-bold">Skriv til os</h2>
                 <p class="small mb-4">Udfyld formularen, så vender vi tilbage.</p>
 
+                <form id="contactForm" novalidate>
+                    <div class="d-flex flex-column flex-md-row gap-3 mb-3">
+                        <div class="w-100">
+                            <label for="navn" class="form-label small mb-1">Navn</label>
+                            <input type="text" class="form-control border-0" id="navn" required>
+                            <div class="invalid-feedback">Skriv dit navn.</div>
+                        </div>
+                        <div class="w-100">
+                            <label for="email" class="form-label small mb-1">E-mail</label>
+                            <input type="email" class="form-control border-0" id="email" required>
+                            <div class="invalid-feedback">Skriv en gyldig e-mail.</div>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="besked" class="form-label small mb-1">Besked</label>
+                        <textarea class="form-control border-0" id="besked" rows="5" required></textarea>
+                        <div class="invalid-feedback">Skriv en besked.</div>
+                    </div>
+
+                    <button type="submit" class="btn btn-olive-green text-white rounded-pill w-100 fw-semibold">Send besked</button>
+                </form>
+
+                <div id="formSuccess" class="alert alert-success mt-3 mb-0 d-none" role="status">
+                    Tak for din besked! Vi vender tilbage hurtigst muligt.
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
 
 </main>
 
