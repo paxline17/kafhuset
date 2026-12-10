@@ -27,6 +27,13 @@
 include "includes/navbar.php";
 ?>
 
+<main>
+
+
+
+
+
+</main>
 
 
 
