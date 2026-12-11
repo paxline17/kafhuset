@@ -1356,6 +1356,102 @@ body {
 	font-size: 10px;
 }
 
+.guesttitle {
+	font-family: "Inter", sans-serif;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.guestcopy {
+	font-family: "Inter", sans-serif;
+	font-size: 13px;
+	color: #555;
+}
+
+.guestoption {
+	display: block;
+	border: 1px solid #D1CBC8;
+	background: #fff;
+	color: #202020;
+	text-align: center;
+	font-family: "Inter", sans-serif;
+	font-size: 13px;
+	cursor: pointer;
+}
+
+.btn-check:checked + .guestoption {
+	border-color: #4B5323;
+	background: #4B5323;
+	color: #fff;
+}
+
+.btn-check:focus-visible + .guestoption {
+	outline: 2px solid #4B5323;
+	outline-offset: 2px;
+}
+
+.datetitle {
+	font-family: "Inter", sans-serif;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.bookingguests {
+	background: #D4D9BD;
+	color: #303817;
+	font-family: "Inter", sans-serif;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.calendarMonth {
+	font-family: "Inter", sans-serif;
+	font-size: 14px;
+	font-weight: 700;
+}
+
+.calendarWeekday {
+	font-family: "Inter", sans-serif;
+	font-size: 10px;
+	font-weight: 600;
+}
+
+#bookingCard .calendarDay {
+	width: 90%;
+	height: 28px;
+	min-height: 28px;
+	margin: 0 auto;
+	aspect-ratio: auto;
+	border: 1px solid #D1CBC8;
+	border-radius: 8px;
+	background: #F9F9F9;
+	color: #202020;
+	font-family: "Inter", sans-serif;
+	font-size: 11px;
+}
+
+#bookingCard .calendarDay:hover:not(:disabled) {
+	background: #E4E6D8;
+}
+
+#bookingCard .calendarDay:focus-visible {
+	outline: 2px solid #4B5323;
+	outline-offset: 1px;
+}
+
+#bookingCard .calendarDay.calendarUnavailable {
+	border-color: transparent;
+	background: transparent;
+	color: #6C757D;
+}
+
+#bookingCard .calendarDay.calendarSelected {
+	background: #4B5323;
+	color: #fff;
+}
+
 @media (min-width: 768px) {
 	.error-page {
 		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
