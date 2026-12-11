@@ -25,6 +25,30 @@
 include "includes/navbar.php";
 ?>
 
+<div class="container py-4 py-md-5">
+    <div class="row align-items-start g-4 g-lg-5">
+        <div class="col-12 col-md-6">
+            <h1 class="bookbordtitle mb-1">Book et bord</h1>
+            <p class="bookbordcopy mb-3">Vi har gjort plads til dig!</p>
+            <div class="row">
+                <div class="col-12 col-md-10">
+                    <div class="ratio ratio-16x9 rounded-4 overflow-hidden">
+                        <img src="img/cafeKaf/rightSide.jpg" alt="" class="w-100 h-100 object-fit-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+            <div class="bg-light-gray bg-opacity-50 rounded-4 p-3 p-md-4">
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
 
 
 <?php
