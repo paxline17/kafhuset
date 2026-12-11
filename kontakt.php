@@ -2,6 +2,7 @@
 <html lang="da">
 <head>
     <meta charset="utf-8">
+    <link rel="icon" type="image/png" href="img/logo/logoBlack.png">
 
     <title>KAF Huset</title>
 
@@ -32,7 +33,7 @@ include "includes/navbar.php";
         <div class="container d-flex flex-column flex-lg-row gap-5">
 
             <div class="w-100">
-                <h1 class="handwritten display-4 mb-3">Kontakt</h1>
+                <h1 class="display-4 mb-3">Kontakt</h1>
                 <p class="small lh-lg">Har du spørgsmål, eller vil du booke bord eller selskab? Skriv til os, ring eller kig forbi. Vi glæder os til at høre fra dig.</p>
                 <hr>
                 <h2 class="fs-5 fw-bold mt-4 mb-3">Find os</h2>

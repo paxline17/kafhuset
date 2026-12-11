@@ -2,6 +2,7 @@
 <html lang="da">
 <head>
     <meta charset="utf-8">
+    <link rel="icon" type="image/png" href="img/logo/logoBlack.png">
     <title>404 – KAF Huset</title>
     <meta name="robots" content="All">
     <meta name="author" content="KAF Huset">
@@ -19,14 +20,14 @@
 
 <?php include "includes/navbar.php"; ?>
 
-    <main class="error-page container-fluid" aria-labelledby="error-title">
-        <section class="error-page__content">
-            <p class="error-page__eyebrow">FEJL 404</p>
-            <h1 class="error-page__title" id="error-title">Ups! Denne side er ikke på menuen</h1>
-            <p class="error-page__message">Vi kan desværre ikke finde den side, du leder efter. Måske er den gået efter en kop kaffe?</p>
-            <a class="error-page__button" href="index.php">Tilbage til forsiden</a>
+    <main class="errorPage container-fluid" aria-labelledby="error-title">
+        <section class="errorPageContent">
+            <p class="errorPageEyebrow">FEJL 404</p>
+            <h1 class="errorPageTitle" id="error-title">Ups! Denne side er ikke på menuen</h1>
+            <p class="errorPageMessage">Vi kan desværre ikke finde den side, du leder efter. Måske er den gået efter en kop kaffe?</p>
+            <a class="errorPageButton" href="index.php">Tilbage til forsiden</a>
         </section>
-        <img class="error-page__illustration" src="img/illustations/coffeeCupBrown.svg" alt="Illustration af en kop kaffe">
+        <img class="errorPageIllustration" src="img/illustations/coffeeCupBrown.svg" alt="Illustration af en kop kaffe">
     </main>
 
 <?php include "includes/footer.php"; ?>

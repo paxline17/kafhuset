@@ -2,6 +2,7 @@
 <html lang="da">
 <head>
     <meta charset="utf-8">
+    <link rel="icon" type="image/png" href="img/logo/logoBlack.png">
     <title>Selskaber | KAF Huset</title>
     <meta name="robots" content="All">
     <meta name="author" content="KAF Huset">
@@ -16,40 +17,40 @@
 
 <?php include "includes/navbar.php"; ?>
 
-<main class="parties-page">
-    <section class="parties-hero" aria-labelledby="parties-title">
-        <div class="parties-hero__inner">
-            <div class="parties-copy">
-                <p class="parties-copy__eyebrow">Hold din næste sammenkomst hos os</p>
-                <h1 class="parties-copy__title" id="parties-title">Selskaber i KAF huset</h1>
-                <p class="parties-copy__text">Fødselsdag, barnedåb eller firmaarrangement? I KAF huset får I hyggelige rammer, hjemmebagt kage og kaffe, der gør samværet til en god oplevelse.</p>
+<main class="partiesPage">
+    <section class="partiesHero" aria-labelledby="parties-title">
+        <div class="partiesHeroInner">
+            <div class="partiesCopy">
+                <p class="partiesCopyEyebrow">Hold din næste sammenkomst hos os</p>
+                <h1 class="partiesCopyTitle" id="parties-title">Selskaber i KAF huset</h1>
+                <p class="partiesCopyText">Fødselsdag, barnedåb eller firmaarrangement? I KAF huset får I hyggelige rammer, hjemmebagt kage og kaffe, der gør samværet til en god oplevelse.</p>
             </div>
-            <div class="parties-photos" aria-label="Kage og kaffe fra KAF Huset">
+            <div class="partiesPhotos" aria-label="Kage og kaffe fra KAF Huset">
                 <img src="img/cafeKaf/brunch.jpeg" alt="Brunchbord med kager, cupcakes og småkager">
                 <img src="img/cafeKaf/bday.jpeg" alt="Fødselsdagskage fra KAF Huset">
                 <img src="img/cafeKaf/cafetable.jpeg" alt="Et hyggeligt dækket cafébord">
             </div>
         </div>
     </section>
-    <section class="parties-benefits" aria-labelledby="parties-benefits-title">
-        <div class="parties-benefits__inner">
-            <h2 class="parties-benefits__title" id="parties-benefits-title">Derfor skal du holde dit selskab hos os:</h2>
-            <div class="parties-benefits__list">
-                <div class="parties-benefit"><img src="img/illustations/coffeeCupWhite.svg" alt=""><span>Nybrygget kaffe og te</span></div>
-                <div class="parties-benefit"><img src="img/illustations/people.svg" alt=""><span>Plads til små og store selskaber</span></div>
-                <div class="parties-benefit"><img src="img/illustations/cake.svg" alt=""><span>Hjemmebagt kage og søde sager</span></div>
-                <div class="parties-benefit"><img src="img/illustations/heart.svg" alt=""><span>Hyggelig stemning og personlig service</span></div>
+    <section class="partiesBenefits" aria-labelledby="parties-benefits-title">
+        <div class="partiesBenefitsInner">
+            <h2 class="partiesBenefitsTitle" id="parties-benefits-title">Derfor skal du holde dit selskab hos os:</h2>
+            <div class="partiesBenefitsList">
+                <div class="partiesBenefit"><img src="img/illustations/coffeeCupWhite.svg" alt=""><span>Nybrygget kaffe og te</span></div>
+                <div class="partiesBenefit"><img src="img/illustations/people.svg" alt=""><span>Plads til små og store selskaber</span></div>
+                <div class="partiesBenefit"><img src="img/illustations/cake.svg" alt=""><span>Hjemmebagt kage og søde sager</span></div>
+                <div class="partiesBenefit"><img src="img/illustations/heart.svg" alt=""><span>Hyggelig stemning og personlig service</span></div>
             </div>
         </div>
     </section>
 
-    <section class="parties-occasions" aria-labelledby="parties-occasions-title">
-        <div class="parties-occasions__inner">
-            <div class="parties-occasions__copy">
-                <p class="parties-occasions__eyebrow">Forskellige anledninger</p>
-                <h2 class="parties-occasions__title" id="parties-occasions-title">Vi skaber rammerne</h2>
-                <p class="parties-occasions__intro">Uanset om I skal fejre en særlig dag eller samle kollegerne, tilpasser vi rammerne efter jeres behov. Vi er blandt andet vært ved:</p>
-                <ul class="parties-occasions__list">
+    <section class="partiesOccasions" aria-labelledby="parties-occasions-title">
+        <div class="partiesOccasionsInner">
+            <div class="partiesOccasionsCopy">
+                <p class="partiesOccasionsEyebrow">Forskellige anledninger</p>
+                <h2 class="partiesOccasionsTitle" id="parties-occasions-title">Vi skaber rammerne</h2>
+                <p class="partiesOccasionsIntro">Uanset om I skal fejre en særlig dag eller samle kollegerne, tilpasser vi rammerne efter jeres behov. Vi er blandt andet vært ved:</p>
+                <ul class="partiesOccasionsList">
                     <li>Fødselsdag</li>
                     <li>Barnedåb</li>
                     <li>Mødregrupper</li>
@@ -58,18 +59,18 @@
                     <li>Jubilæer</li>
                 </ul>
             </div>
-            <div class="parties-occasions__photos" aria-label="Selskaber og serveringer hos KAF Huset">
+            <div class="partiesOccasionsPhotos" aria-label="Selskaber og serveringer hos KAF Huset">
                 <img src="img/cafeKaf/cafetable.jpeg" alt="Kager serveret på cafébord">
                 <img src="img/cafeKaf/bday.jpeg" alt="Fødselsdagsbord med kage og serveringer">
             </div>
         </div>
     </section>
-    <section class="parties-booking" aria-labelledby="parties-booking-title">
-        <div class="parties-booking__inner">
-            <form class="parties-booking__form" action="selskaber.php" method="post">
-                <h2 class="parties-booking__title" id="parties-booking-title">Book dit selskab</h2>
-                <p class="parties-booking__intro">Udfyld formularen nedenfor, så vender vi tilbage hurtigst muligt.</p>
-                <div class="parties-booking__fields">
+    <section class="partiesBooking" aria-labelledby="parties-booking-title">
+        <div class="partiesBookingInner">
+            <form class="partiesBookingForm" action="selskaber.php" method="post">
+                <h2 class="partiesBookingTitle" id="parties-booking-title">Book dit selskab</h2>
+                <p class="partiesBookingIntro">Udfyld formularen nedenfor, så vender vi tilbage hurtigst muligt.</p>
+                <div class="partiesBookingFields">
                     <label class="visually-hidden" for="booking-name">Navn</label>
                     <input id="booking-name" name="name" type="text" placeholder="Navn" autocomplete="name" required>
                     <label class="visually-hidden" for="booking-email">E-mail</label>
@@ -87,9 +88,9 @@
                 </div>
                 <label class="visually-hidden" for="booking-message">Besked</label>
                 <textarea id="booking-message" name="message" placeholder="Besked" required></textarea>
-                <button class="parties-booking__submit" type="submit">Send besked</button>
+                <button class="partiesBookingSubmit" type="submit">Send besked</button>
             </form>
-            <p class="parties-booking__note">Vi glæder os til at høre fra dig.</p>
+            <p class="partiesBookingNote">Vi glæder os til at høre fra dig.</p>
         </div>
     </section>
 </main>

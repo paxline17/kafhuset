@@ -2,6 +2,7 @@
 <html lang="da">
 <head>
     <meta charset="utf-8">
+    <link rel="icon" type="image/png" href="img/logo/logoBlack.png">
 
     <title>KAF Huset</title>
 

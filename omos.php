@@ -2,6 +2,7 @@
 <html lang="da">
 <head>
     <meta charset="utf-8">
+    <link rel="icon" type="image/png" href="img/logo/logoBlack.png">
 
     <title>KAF Huset</title>
 
@@ -33,7 +34,7 @@ include "includes/navbar.php";
     <div class="container d-flex flex-column flex-lg-row align-items-center gap-5">
         <div class="w-100">
             <p class="small mb-3">Om os</p>
-            <h1 class="handwritten display-3">Et hus med plads til hygge</h1>
+            <h1 class="display-3">Et hus med plads til hygge</h1>
             <p class="small mt-3 mb-0">Her er der plads til kaffe, kage og gode samtaler.</p>
         </div>
         <img src="img/cafeKaf/couch.jpg" alt="KAF sofa" class="w-100 rounded-4" style="aspect-ratio:3/2;object-fit:cover;min-width:0">
@@ -43,7 +44,7 @@ include "includes/navbar.php";
     <section class="py-5">
         <div class="container d-flex flex-column flex-lg-row align-items-center gap-5 mb-5">
             <div class="w-100">
-                <h2 class="handwritten display-5 mb-3">Hvordan blev KAF til?</h2>
+                <h2 class="display-5 mb-3">Hvordan blev KAF til?</h2>
                     <p class="small lh-lg">KAF startede som en drøm om et sted, hvor man kunne mødes over en kop kaffe og et stykke hjemmebagt kage. Med mange timers arbejde og et hus fuld af potentiale blev drømmen langsomt til virkelighed. Hver en krog er indrettet med omtanke, så alle kan føle sig hjemme.</p>
                     </div>
             <img src="img/cafeKaf/ladder.jpg" alt="renovering" class="w-100 rounded-4" style="aspect-ratio:16/9;object-fit:cover;min-width:0">
@@ -52,7 +53,7 @@ include "includes/navbar.php";
         <div class="container d-flex flex-column-reverse flex-lg-row align-items-center gap-5">
         <img src="img/cafeKaf/clara.png" alt="Clara står ved disken i KAF" class="w-100 rounded-4" style="aspect-ratio:4/3;object-fit:cover;min-width:0">
         <div class="w-100">
-            <h2 class="handwritten display-5 mb-3">Menneskerne bag KAF Huset</h2>
+            <h2 class="display-5 mb-3">Menneskerne bag KAF Huset</h2>
             <p class="small lh-lg">Bag KAF huset står Clara, som bager, brygger og tager imod jer med et smil hver dag.</p>
         </div>
     </div>
@@ -60,7 +61,7 @@ include "includes/navbar.php";
 
     <div class="bg-dark-brown text-white py-5">
         <div class="container">
-            <h2 class="handwritten fs-1 mb-4">Det vi tror på</h2>
+            <h2 class="fs-1 mb-4">Det vi tror på</h2>
             <div class="row g-3" id="beliefs"></div>
     </div>
     </section>

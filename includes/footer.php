@@ -8,7 +8,7 @@ $footerData = json_decode(file_get_contents($footerFile), true);
         <div class="row g-0 align-items-stretch">
             <div class="col-12 col-md-6 col-lg-3 d-flex flex-row flex-md-column align-items-center align-items-md-start text-start pb-3 pb-md-0">
                 <a class="d-flex flex-row flex-md-column align-items-center align-items-md-start text-white text-decoration-none" href="index.php" aria-label="Kafhuset, forsiden">
-                    <img class="footer-logo img-fluid d-block me-3 me-md-0 mb-md-2" src="img/logo/logoWhite.png" alt="Kafhuset">
+                    <img class="footerLogo img-fluid d-block me-3 me-md-0 mb-md-2" src="img/logo/logoWhite.png" alt="Kafhuset">
                     <span class="d-block small w-75"><?= htmlspecialchars($footerData['tagline']) ?></span>
                 </a>
             </div>
@@ -68,7 +68,7 @@ $footerData = json_decode(file_get_contents($footerFile), true);
 
             <div class="col-3 col-md-2 col-lg-1 position-relative d-flex justify-content-center align-items-center pt-3 pt-md-0 px-md-2">
                 <span class="vr position-absolute top-0 start-0 h-100 d-none d-lg-block opacity-50" aria-hidden="true"></span>
-                <img class="footer-coffee img-fluid w-75" src="img/illustations/coffeeCupWhite.svg" alt="En kop kaffe">
+                <img class="footerCoffee img-fluid w-75" src="img/illustations/coffeeCupWhite.svg" alt="En kop kaffe">
             </div>
         </div>
     </div>
