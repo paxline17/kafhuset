@@ -31,11 +31,12 @@ include "includes/navbar.php";
             <h1 class="bookbordtitle mb-1">Book et bord</h1>
             <p class="bookbordcopy mb-3" id="bookingCopy">Vi har gjort plads til dig!</p>
             <div class="row" id="bookingImage">
-                <div class="col-12 col-md-10">
+                <div class="col-12 col-md-12">
                     <div class="ratio ratio-16x9 rounded-4 overflow-hidden">
                         <img src="img/cafeKaf/rightSide.jpg" alt="" class="w-100 h-100 object-fit-cover">
                     </div>
                 </div>
+
             </div>
         </div>
 
@@ -140,14 +141,96 @@ include "includes/navbar.php";
                         <button type="button" class="btn btn-olive-green text-white rounded-pill px-4 py-2 fw-semibold" id="showTimeStep" disabled>Vælg tidspunkt</button>
                     </div>
                 </div>
+
+                <div id="timeStep" class="d-none">
+                    <p class="small mb-2">Trin 3 af 4</p>
+
+                    <div class="row g-2 mb-3">
+                        <div class="col-3">
+                            <div class="border-bottom border-3 border-olive-green rounded-pill mb-1"></div>
+                            <small class="small fw-semibold text-olive-green">Gæster</small>
+                        </div>
+                        <div class="col-3">
+                            <div class="border-bottom border-3 border-olive-green rounded-pill mb-1"></div>
+                            <small class="small fw-semibold text-olive-green">Dato</small>
+                        </div>
+                        <div class="col-3">
+                            <div class="border-bottom border-3 border-olive-green rounded-pill mb-1"></div>
+                            <small class="small fw-semibold text-olive-green">Tid</small>
+                        </div>
+                        <div class="col-3">
+                            <div class="border-bottom border-3 border-light-gray rounded-pill mb-1"></div>
+                            <small class="small text-secondary">Detaljer</small>
+                        </div>
+                    </div>
+
+                    <div class="border-top border-light-gray mb-3"></div>
+
+                    <h2 class="datetitle mb-1">Vælg et tidspunkt</h2>
+                    <p class="guestcopy mb-3">Vælg blandt de ledige tider.</p>
+                    <div class="bookingguests rounded-3 px-3 py-2 mb-3" id="timeSummary"></div>
+
+                    <div class="row row-cols-3 g-2 mb-2" id="timeOptions" role="group" aria-label="Vælg tidspunkt"></div>
+                    <button type="button" class="btn btn-link text-dark text-decoration-none p-0 mb-3 d-none" id="showMoreTimes" aria-expanded="false">Vis flere tidspunkter</button>
+
+                    <div class="d-flex align-items-center justify-content-between gap-2">
+                        <button type="button" class="btn btn-link text-dark text-decoration-none px-0" id="backToDate">‹ Tilbage</button>
+                        <button type="button" class="btn btn-olive-green text-white rounded-pill px-4 py-2 fw-semibold" id="showDetailsStep" disabled>Udfyld detaljer</button>
+                    </div>
+                </div>
+
+                <div id="detailsStep" class="d-none">
+                    <p class="small mb-2">Trin 4 af 4</p>
+
+                    <div class="row g-2 mb-3">
+                        <div class="col-3">
+                            <div class="border-bottom border-3 border-olive-green rounded-pill mb-1"></div>
+                            <small class="small fw-semibold text-olive-green">Gæster</small>
+                        </div>
+                        <div class="col-3">
+                            <div class="border-bottom border-3 border-olive-green rounded-pill mb-1"></div>
+                            <small class="small fw-semibold text-olive-green">Dato</small>
+                        </div>
+                        <div class="col-3">
+                            <div class="border-bottom border-3 border-olive-green rounded-pill mb-1"></div>
+                            <small class="small fw-semibold text-olive-green">Tid</small>
+                        </div>
+                        <div class="col-3">
+                            <div class="border-bottom border-3 border-olive-green rounded-pill mb-1"></div>
+                            <small class="small fw-semibold text-olive-green">Detaljer</small>
+                        </div>
+                    </div>
+
+                    <div class="border-top border-light-gray mb-3"></div>
+
+                    <h2 class="datetitle mb-1">Dine oplysninger</h2>
+                    <p class="guestcopy mb-3">Udfyld dine kontaktoplysninger for at booke.</p>
+                    <div class="bookingguests rounded-3 px-3 py-2 mb-3" id="detailsSummary"></div>
+
+                    <form id="bookingDetailsForm">
+                        <div class="mb-3">
+                            <label class="form-label bookinglabel mb-1" for="bookingName">Fulde navn</label>
+                            <input class="form-control bookinginput rounded-3" type="text" id="bookingName" name="name" placeholder="Indtast dit navn" autocomplete="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label bookinglabel mb-1" for="bookingEmail">E-mail</label>
+                            <input class="form-control bookinginput rounded-3" type="text" id="bookingEmail" name="email" placeholder="navn@eksempel.dk" autocomplete="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label bookinglabel mb-1" for="bookingPhone">Telefonnummer</label>
+                            <input class="form-control bookinginput rounded-3" type="text" id="bookingPhone" name="phone" placeholder="+45" autocomplete="tel" required>
+                        </div>
+
+                        <div class="d-flex align-items-center justify-content-between gap-2">
+                            <button type="button" class="btn btn-link text-dark text-decoration-none px-0" id="backToTime">‹ Tilbage</button>
+                            <button type="submit" class="btn btn-olive-green text-white rounded-pill px-4 py-2 fw-semibold">Book bord</button>
+                        </div>
+                    </form>
+                </div>
             </div>
         </div>
     </div>
 </div>
-
-
-
-
 
 <?php
 include "includes/footer.php";
@@ -158,6 +241,8 @@ include "includes/footer.php";
     (() => {
         const guestStep = document.getElementById("guestStep");
         const dateStep = document.getElementById("dateStep");
+        const timeStep = document.getElementById("timeStep");
+        const detailsStep = document.getElementById("detailsStep");
         const guestChoices = document.querySelectorAll('input[name="guests"]');
         const guestSummary = document.getElementById("dateGuestSummary");
         const copy = document.getElementById("bookingCopy");
@@ -166,10 +251,28 @@ include "includes/footer.php";
         const weekdayRow = document.getElementById("calendarWeekdays");
         const calendarDays = document.getElementById("calendarDays");
         const nextDateButton = document.getElementById("showTimeStep");
+        const timeOptions = document.getElementById("timeOptions");
+        const timeSummary = document.getElementById("timeSummary");
+        const moreTimesButton = document.getElementById("showMoreTimes");
+        const detailsButton = document.getElementById("showDetailsStep");
+        const detailsSummary = document.getElementById("detailsSummary");
+        const contactForm = document.getElementById("bookingDetailsForm");
+        const contactInputs = [
+            [document.getElementById("bookingName"), "bookingName"],
+            [document.getElementById("bookingEmail"), "bookingEmail"],
+            [document.getElementById("bookingPhone"), "bookingPhone"]
+        ];
         const today = new Date();
         today.setHours(0, 0, 0, 0);
         let selectedGuests = sessionStorage.getItem("bookingGuests") || "2";
         let selectedDate = sessionStorage.getItem("bookingDate") || "";
+        let selectedTime = sessionStorage.getItem("bookingTime") || "";
+        let showAllTimes = false;
+
+        contactInputs.forEach(([input, key]) => {
+            input.value = sessionStorage.getItem(key) || "";
+            input.addEventListener("input", () => sessionStorage.setItem(key, input.value));
+        });
         const savedDate = selectedDate ? new Date(`${selectedDate}T00:00:00`) : null;
         let calendarMonth = savedDate && savedDate >= today
             ? new Date(savedDate.getFullYear(), savedDate.getMonth(), 1)
@@ -240,6 +343,10 @@ include "includes/footer.php";
                         if (!isUnavailable) {
                             dayButton.setAttribute("aria-pressed", isSelected ? "true" : "false");
                             dayButton.addEventListener("click", () => {
+                                if (selectedDate !== dateValue) {
+                                    selectedTime = "";
+                                    sessionStorage.removeItem("bookingTime");
+                                }
                                 selectedDate = dateValue;
                                 sessionStorage.setItem("bookingDate", selectedDate);
                                 nextDateButton.disabled = false;
@@ -261,6 +368,59 @@ include "includes/footer.php";
             nextDateButton.disabled = !selectedDate;
         }
 
+        function renderTimeOptions() {
+            timeOptions.replaceChildren();
+            const chosenDate = new Date(`${selectedDate}T00:00:00`);
+            const weekday = chosenDate.getDay();
+            if (weekday === 0) {
+                const closedMessage = document.createElement("p");
+                closedMessage.className = "guestcopy col-12 mb-3";
+                closedMessage.textContent = "Vi holder lukket om søndagen.";
+                timeOptions.appendChild(closedMessage);
+                moreTimesButton.classList.add("d-none");
+                detailsButton.disabled = true;
+                return;
+            }
+            const openHour = weekday === 6 ? 9 : 10;
+            const closeHour = weekday === 6 ? 14 : 17;
+            const now = new Date();
+            const times = [];
+
+            for (let minutes = openHour * 60 + 30; minutes < closeHour * 60; minutes += 30) {
+                const hour = Math.floor(minutes / 60);
+                const minute = minutes % 60;
+                const slot = new Date(chosenDate.getFullYear(), chosenDate.getMonth(), chosenDate.getDate(), hour, minute);
+                if (slot > now) {
+                    times.push(`${String(hour).padStart(2, "0")}.${String(minute).padStart(2, "0")}`);
+                }
+            }
+
+            times.forEach((time, index) => {
+                const column = document.createElement("div");
+                column.className = "col";
+                if (index >= 9 && !showAllTimes) column.classList.add("d-none");
+
+                const button = document.createElement("button");
+                button.type = "button";
+                button.className = `timeoption w-100 rounded-3${time === selectedTime ? " timeSelected" : ""}`;
+                button.textContent = time;
+                button.setAttribute("aria-pressed", time === selectedTime ? "true" : "false");
+                button.addEventListener("click", () => {
+                    selectedTime = time;
+                    sessionStorage.setItem("bookingTime", selectedTime);
+                    detailsButton.disabled = false;
+                    renderTimeOptions();
+                });
+                column.appendChild(button);
+                timeOptions.appendChild(column);
+            });
+
+            moreTimesButton.classList.toggle("d-none", times.length <= 9);
+            moreTimesButton.textContent = showAllTimes ? "Vis færre tidspunkter" : "Vis flere tidspunkter";
+            moreTimesButton.setAttribute("aria-expanded", showAllTimes ? "true" : "false");
+            detailsButton.disabled = !selectedTime;
+        }
+
         document.getElementById("showDateStep").addEventListener("click", () => {
             const chosen = document.querySelector('input[name="guests"]:checked');
             if (!chosen) return;
@@ -279,6 +439,56 @@ include "includes/footer.php";
             guestStep.classList.remove("d-none");
             copy.classList.remove("d-none", "d-md-block");
             image.classList.remove("d-none", "d-md-flex");
+        });
+
+        nextDateButton.addEventListener("click", () => {
+            if (!selectedDate) return;
+            const date = new Date(`${selectedDate}T00:00:00`);
+            const dateText = date.toLocaleDateString("da-DK", {
+                weekday: "short",
+                day: "numeric",
+                month: "long",
+                year: "numeric"
+            });
+            timeSummary.textContent = `${guestLabel(selectedGuests)} · ${dateText.charAt(0).toUpperCase()}${dateText.slice(1)}`;
+            dateStep.classList.add("d-none");
+            timeStep.classList.remove("d-none");
+            renderTimeOptions();
+        });
+
+        document.getElementById("backToDate").addEventListener("click", () => {
+            timeStep.classList.add("d-none");
+            dateStep.classList.remove("d-none");
+        });
+
+        detailsButton.addEventListener("click", () => {
+            if (!selectedTime || !selectedDate) return;
+            const date = new Date(`${selectedDate}T00:00:00`);
+            const dateText = date.toLocaleDateString("da-DK", {
+                weekday: "short",
+                day: "numeric",
+                month: "long",
+                year: "numeric"
+            });
+            const formattedDate = `${dateText.charAt(0).toUpperCase()}${dateText.slice(1)}`;
+            detailsSummary.textContent = `${guestLabel(selectedGuests)} · ${formattedDate}\nKl. ${selectedTime}`;
+            timeStep.classList.add("d-none");
+            detailsStep.classList.remove("d-none");
+        });
+
+        document.getElementById("backToTime").addEventListener("click", () => {
+            detailsStep.classList.add("d-none");
+            timeStep.classList.remove("d-none");
+        });
+
+        contactForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+            window.location.href = "404.php";
+        });
+
+        moreTimesButton.addEventListener("click", () => {
+            showAllTimes = !showAllTimes;
+            renderTimeOptions();
         });
 
         document.getElementById("previousMonth").addEventListener("click", () => {

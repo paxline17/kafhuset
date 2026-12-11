@@ -1346,14 +1346,14 @@ body {
 
 .bookbordtitle {
 	font-family: "Caveat", cursive;
-	font-size: 30px;
+	font-size: 36px;
 	font-weight: 400;
 	line-height: 1;
 }
 
 .bookbordcopy {
 	font-family: "Inter", sans-serif;
-	font-size: 10px;
+	font-size: 13px;
 }
 
 .guesttitle {
@@ -1404,6 +1404,25 @@ body {
 	font-family: "Inter", sans-serif;
 	font-size: 13px;
 	font-weight: 600;
+	white-space: pre-line;
+}
+
+.bookinglabel {
+	font-family: "Inter", sans-serif;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.bookinginput {
+	min-height: 42px;
+	border-color: #D1CBC8;
+	font-family: "Inter", sans-serif;
+	font-size: 14px;
+}
+
+.bookinginput:focus {
+	border-color: #4B5323;
+	box-shadow: 0 0 0 3px rgba(75, 83, 35, .15);
 }
 
 .calendarMonth {
@@ -1448,6 +1467,31 @@ body {
 }
 
 #bookingCard .calendarDay.calendarSelected {
+	background: #4B5323;
+	color: #fff;
+}
+
+.timeoption {
+	height: 44px;
+	border: 1px solid #D1CBC8;
+	background: #fff;
+	color: #202020;
+	font-family: "Inter", sans-serif;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.timeoption:hover {
+	border-color: #4B5323;
+}
+
+.timeoption:focus-visible {
+	outline: 2px solid #4B5323;
+	outline-offset: 2px;
+}
+
+.timeoption.timeSelected {
+	border-color: #4B5323;
 	background: #4B5323;
 	color: #fff;
 }
