@@ -54,7 +54,7 @@ include "includes/navbar.php";
             </div>
 
             <div class="kafhusetHomeDrink">
-                <img class="kafhusetHomeDrinkImage" src="img/drinks/KafPink.jpg" alt="KAF kaffe i kop med lyserød baggrund">
+                <img class="kafhusetHomeDrinkImage" src="img/drinks/kafPink.jpg" alt="KAF kaffe i kop med lyserød baggrund">
             </div>
         </div>
     </div>
