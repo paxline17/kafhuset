@@ -30,17 +30,17 @@ $menu = json_decode($jsonData, true);
 $sections = is_array($menu["sections"] ?? null) ? $menu["sections"] : [];
 ?>
 
-<main class="menuPage flex-grow-1">
-    <header class="menuHeader text-center py-2 py-md-3">
+<div role="main" class="menuPage flex-grow-1">
+    <div class="menuHeader text-center py-2 py-md-3">
         <h1 class="menuTitle fs-2 fs-md-1 mb-0">Menu kort</h1>
-    </header>
+    </div>
 
     <div class="container menuContent px-3 px-md-5 py-4 py-md-5">
         <?php foreach ($sections as $sectionIndex => $section):
             $items = is_array($section["items"] ?? null) ? $section["items"] : [];
             $columnBreak = (int) ceil(count($items) / 2);
             ?>
-            <section class="menuSection <?= $sectionIndex > 0 ? 'mt-5' : '' ?>" aria-labelledby="menuSectionTitle<?= (int) $sectionIndex ?>">
+            <div class="menuSection <?= $sectionIndex > 0 ? 'mt-5' : '' ?>" aria-labelledby="menuSectionTitle<?= (int) $sectionIndex ?>">
                 <h2 class="menuSectionTitle" id="menuSectionTitle<?= (int) $sectionIndex ?>">
                     <?= htmlspecialchars($section["name"] ?? "", ENT_QUOTES, "UTF-8") ?>
                 </h2>
@@ -82,10 +82,10 @@ $sections = is_array($menu["sections"] ?? null) ? $menu["sections"] : [];
                         </div>
                     <?php endforeach; ?>
                 </div>
-            </section>
+            </div>
         <?php endforeach; ?>
     </div>
-</main>
+</div>
 
 <?php
 include "includes/footer.php";

@@ -13,7 +13,7 @@ $footerData = json_decode(file_get_contents($footerFile), true);
                 </a>
             </div>
 
-            <section class="col-12 col-md-6 col-lg-3 position-relative pt-3 pb-4 px-md-3 py-lg-0" aria-labelledby="footer-find-us">
+            <div role="region" class="col-12 col-md-6 col-lg-3 position-relative pt-3 pb-4 px-md-3 py-lg-0" aria-labelledby="footer-find-us">
                 <hr class="d-md-none border-white opacity-50 my-3">
                 <span class="vr position-absolute top-0 start-0 h-100 d-none d-lg-block opacity-50" aria-hidden="true"></span>
                 <h2 class="h6 fw-bold mb-3" id="footer-find-us">Find os</h2>
@@ -27,13 +27,13 @@ $footerData = json_decode(file_get_contents($footerFile), true);
                         <a class="text-white" href="tel:<?= htmlspecialchars($footerData['phone_link']) ?>"><?= htmlspecialchars($footerData['phone']) ?></a>
                     </li>
                 </ul>
-            </section>
+            </div>
 
             <div class="col-12 d-none d-md-block d-lg-none">
                 <hr class="border-white opacity-50 my-2">
             </div>
 
-            <section class="col-12 col-md-6 col-lg-3 position-relative pt-3 pb-4 px-md-3 py-lg-0" aria-labelledby="footer-opening-hours">
+            <div role="region" class="col-12 col-md-6 col-lg-3 position-relative pt-3 pb-4 px-md-3 py-lg-0" aria-labelledby="footer-opening-hours">
                 <hr class="d-md-none border-white opacity-50 my-3">
                 <span class="vr position-absolute top-0 start-0 h-100 d-none d-lg-block opacity-50" aria-hidden="true"></span>
                 <h2 class="h6 fw-bold mb-3" id="footer-opening-hours">Åbningstider</h2>
@@ -45,13 +45,13 @@ $footerData = json_decode(file_get_contents($footerFile), true);
                         </li>
                     <?php endforeach; ?>
                 </ul>
-            </section>
+            </div>
 
             <div class="col-12 d-md-none py-0">
                 <hr class="border-white opacity-50 my-3">
             </div>
 
-            <section class="col-9 col-md-4 col-lg-2 position-relative pt-3 pb-3 px-md-3 py-lg-0" aria-labelledby="footer-follow">
+            <div role="region" class="col-9 col-md-4 col-lg-2 position-relative pt-3 pb-3 px-md-3 py-lg-0" aria-labelledby="footer-follow">
                 <span class="vr position-absolute top-0 start-0 h-100 d-none d-lg-block opacity-50" aria-hidden="true"></span>
                 <h2 class="h6 fw-bold mb-3" id="footer-follow">Følg med</h2>
                 <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small">
@@ -64,7 +64,7 @@ $footerData = json_decode(file_get_contents($footerFile), true);
                         </li>
                     <?php endforeach; ?>
                 </ul>
-            </section>
+            </div>
 
             <div class="col-3 col-md-2 col-lg-1 position-relative d-flex justify-content-center align-items-center pt-3 pt-md-0 px-md-2">
                 <span class="vr position-absolute top-0 start-0 h-100 d-none d-lg-block opacity-50" aria-hidden="true"></span>

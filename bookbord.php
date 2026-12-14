@@ -211,15 +211,15 @@ include "includes/navbar.php";
                     <form id="bookingDetailsForm">
                         <div class="mb-3">
                             <label class="form-label bookinglabel mb-1" for="bookingName">Fulde navn</label>
-                            <input class="form-control bookinginput rounded-3" type="text" id="bookingName" name="name" placeholder="Indtast dit navn" autocomplete="name" required>
+                            <input class="form-control bookinginput rounded-3" type="text" id="bookingName" name="name" placeholder="Indtast dit navn" autocomplete="name">
                         </div>
                         <div class="mb-3">
                             <label class="form-label bookinglabel mb-1" for="bookingEmail">E-mail</label>
-                            <input class="form-control bookinginput rounded-3" type="text" id="bookingEmail" name="email" placeholder="navn@eksempel.dk" autocomplete="email" required>
+                            <input class="form-control bookinginput rounded-3" type="text" id="bookingEmail" name="email" placeholder="navn@eksempel.dk" autocomplete="email">
                         </div>
                         <div class="mb-3">
                             <label class="form-label bookinglabel mb-1" for="bookingPhone">Telefonnummer</label>
-                            <input class="form-control bookinginput rounded-3" type="text" id="bookingPhone" name="phone" placeholder="+45" autocomplete="tel" required>
+                            <input class="form-control bookinginput rounded-3" type="text" id="bookingPhone" name="phone" placeholder="+45" autocomplete="tel">
                         </div>
 
                         <div class="d-flex align-items-center justify-content-between gap-2">

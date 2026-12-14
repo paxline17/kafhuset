@@ -17,8 +17,8 @@
 
 <?php include "includes/navbar.php"; ?>
 
-<main class="partiesPage">
-    <section class="partiesHero" aria-labelledby="parties-title">
+<div role="main" class="partiesPage">
+    <div role="region" class="partiesHero" aria-labelledby="parties-title">
         <div class="partiesHeroInner">
             <div class="partiesCopy">
                 <p class="partiesCopyEyebrow">Hold din næste sammenkomst hos os</p>
@@ -31,8 +31,8 @@
                 <img src="img/cafeKaf/cafetable.jpeg" alt="Et hyggeligt dækket cafébord">
             </div>
         </div>
-    </section>
-    <section class="partiesBenefits" aria-labelledby="parties-benefits-title">
+    </div>
+    <div role="region" class="partiesBenefits" aria-labelledby="parties-benefits-title">
         <div class="partiesBenefitsInner">
             <h2 class="partiesBenefitsTitle" id="parties-benefits-title">Derfor skal du holde dit selskab hos os:</h2>
             <div class="partiesBenefitsList">
@@ -42,9 +42,9 @@
                 <div class="partiesBenefit"><img src="img/illustations/heart.svg" alt=""><span>Hyggelig stemning og personlig service</span></div>
             </div>
         </div>
-    </section>
+    </div>
 
-    <section class="partiesOccasions" aria-labelledby="parties-occasions-title">
+    <div role="region" class="partiesOccasions" aria-labelledby="parties-occasions-title">
         <div class="partiesOccasionsInner">
             <div class="partiesOccasionsCopy">
                 <p class="partiesOccasionsEyebrow">Forskellige anledninger</p>
@@ -64,8 +64,8 @@
                 <img src="img/cafeKaf/bday.jpeg" alt="Fødselsdagsbord med kage og serveringer">
             </div>
         </div>
-    </section>
-    <section class="partiesBooking" aria-labelledby="parties-booking-title">
+    </div>
+    <div role="region" class="partiesBooking" aria-labelledby="parties-booking-title">
         <div class="partiesBookingInner">
             <form class="partiesBookingForm" action="selskaber.php" method="post">
                 <h2 class="partiesBookingTitle" id="parties-booking-title">Book dit selskab</h2>
@@ -92,8 +92,8 @@
             </form>
             <p class="partiesBookingNote">Vi glæder os til at høre fra dig.</p>
         </div>
-    </section>
-</main>
+    </div>
+</div>
 
 <?php include "includes/footer.php"; ?>
 

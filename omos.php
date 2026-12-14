@@ -29,8 +29,8 @@ include "includes/navbar.php";
 ?>
 
 
-<main>
-<section class="bg-dark-brown text-white py-5">
+<div role="main">
+<div class="bg-dark-brown text-white py-5">
     <div class="container d-flex flex-column flex-lg-row align-items-center gap-5">
         <div class="w-100">
             <p class="small mb-3">Om os</p>
@@ -39,9 +39,9 @@ include "includes/navbar.php";
         </div>
         <img src="img/cafeKaf/couch.jpg" alt="KAF sofa" class="w-100 rounded-4" style="aspect-ratio:3/2;object-fit:cover;min-width:0">
     </div>
-</section>
+</div>
 
-    <section class="py-5">
+    <div class="py-5">
         <div class="container d-flex flex-column flex-lg-row align-items-center gap-5 mb-5">
             <div class="w-100">
                 <h2 class="display-5 mb-3">Hvordan blev KAF til?</h2>
@@ -57,15 +57,15 @@ include "includes/navbar.php";
             <p class="small lh-lg">Bag KAF huset står Clara, som bager, brygger og tager imod jer med et smil hver dag.</p>
         </div>
     </div>
-    </section>
+    </div>
 
     <div class="bg-dark-brown text-white py-5">
         <div class="container">
             <h2 class="fs-1 mb-4">Det vi tror på</h2>
             <div class="row g-3" id="beliefs"></div>
     </div>
-    </section>
-</main>
+    </div>
+</div>
 
 <?php
 include "includes/footer.php";
@@ -85,7 +85,7 @@ include "includes/footer.php";
             <div class="card bg-white border-0 rounded-3 h-100 p-3 flex-row gap-3 align-items-start">
                 <span class="badge rounded-circle bg-light-gray text-dark flex-shrink-0 d-flex align-items-center justify-content-center" style="width:1.6rem;height:1.6rem">0${i + 1}</span>
                 <div>
-                    <h3 class="fs-6 fw-semibold mb-1">${b.title}</h3>
+                    <h3 class="beliefTitle fs-6 fw-semibold mb-1">${b.title}</h3>
                     <p class="small text-body-secondary mb-0">${b.text}</p>
                 </div>
             </div>

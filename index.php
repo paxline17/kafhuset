@@ -1,3 +1,8 @@
+<?php
+$jsonData = file_get_contents("events.json");
+$events = json_decode($jsonData, true) ?? [];
+$upcomingEvents = is_array($events["upcomingEvents"] ?? null) ? $events["upcomingEvents"] : [];
+?>
 <!DOCTYPE html>
 <html lang="da">
 <head>
@@ -26,8 +31,8 @@
 include "includes/navbar.php";
 ?>
 
-<main>
-    <section class="kafhusetHome" aria-label="Populære valg fra KAF">
+<div role="main">
+    <div role="region" class="kafhusetHome" aria-label="Populære valg fra KAF">
         <div class="kafhusetHomeHero">
             <img class="kafhusetHomeImage" src="img/cafeKaf/leftSide.jpg" alt="Hyggelig caféindretning med borde og lænestole">
         </div>
@@ -52,9 +57,9 @@ include "includes/navbar.php";
                 <img class="kafhusetHomeDrinkImage" src="img/drinks/KafPink.jpg" alt="KAF kaffe i kop med lyserød baggrund">
             </div>
         </div>
-    </section>
+    </div>
 
-    <section class="kafhusetCookie" aria-labelledby="kafhuset-cookie-title">
+    <div role="region" class="kafhusetCookie" aria-labelledby="kafhuset-cookie-title">
         <div class="kafhusetCookieInner">
             <img class="kafhusetCookieImage" src="img/cafeKaf/Cookie.jpg" alt="Månedens hjemmebagte cookie">
             <div class="kafhusetCookieCopy">
@@ -66,40 +71,42 @@ include "includes/navbar.php";
                 <a class="kafhusetCookieMore" href="menukort.php">Se mere</a>
             </div>
         </div>
-    </section>
+    </div>
 
-    <section class="kafhusetEvents" aria-labelledby="kafhuset-events-title">
+    <div role="region" class="kafhusetEvents" aria-labelledby="kafhuset-events-title">
         <div class="kafhusetEventsInner">
-            <header class="kafhusetEventsHeader">
+            <div class="kafhusetEventsHeader">
                 <h2 class="kafhusetEventsTitle" id="kafhuset-events-title">Kommende events</h2>
                 <a class="kafhusetEventsAll" href="events.php">Se alle events <span aria-hidden="true">→</span></a>
-            </header>
+            </div>
 
             <div class="kafhusetEventsList">
-                <article class="kafhusetEvent">
-                    <img class="kafhusetEventImage" src="img/cafeKaf/MurderMystery2.jpg" alt="Stemningsbillede til Murder Mystery 2">
-                    <h3 class="kafhusetEventTitle">Murder Mystery 2</h3>
-                    <p class="kafhusetEventDescription">En lokal bogklub mødes for at fejre udgivelsen af deres forfærdelige mysterium. Men da de skåler, falder formanden om. Hendes egen bog viser sig nemlig at være baseret på medlemmernes hemmeligheder.</p>
-                    <p class="kafhusetEventDate">28 December - KL 19.00 - 21.00</p>
-                </article>
+                <?php foreach ($upcomingEvents as $event):
+                    $imagePath = $event["image"] ?? "";
+                    $isPlaceholderImage = pathinfo($imagePath, PATHINFO_EXTENSION) === "svg";
+                    $eventDate = !empty($event["date"]) ? date("d. m. Y", strtotime($event["date"])) : "[Dato]";
+                    $eventTime = !empty($event["time"]["start"])
+                        ? "KL. " . $event["time"]["start"] . " - " . ($event["time"]["end"] ?? "")
+                        : "KL. [Tid]";
+                    ?>
+                    <div class="kafhusetEvent">
+                        <?php if (!empty($imagePath)): ?>
+                            <img
+                                class="kafhusetEventImage <?= $isPlaceholderImage ? 'kafhusetEventImagePlaceholder' : '' ?>"
+                                src="<?= htmlspecialchars($imagePath) ?>"
+                                alt="<?= $isPlaceholderImage ? '' : htmlspecialchars($event["title"] ?? "Event") ?>"
+                            >
+                        <?php endif; ?>
 
-                <article class="kafhusetEvent">
-                    <img class="kafhusetEventImage kafhusetEventImagePlaceholder" src="img/illustations/coffeeCupBrown.svg" alt="">
-                    <h3 class="kafhusetEventTitle">Event kommer senere</h3>
-                    <p class="kafhusetEventDescription">Informationen om eventet og datoen kommer senere.</p>
-                    <p class="kafhusetEventDate">[Dato] - KL [TID]</p>
-                </article>
-
-                <article class="kafhusetEvent">
-                    <img class="kafhusetEventImage kafhusetEventImagePlaceholder" src="img/illustations/coffeeCupBrown.svg" alt="">
-                    <h3 class="kafhusetEventTitle">Event kommer senere</h3>
-                    <p class="kafhusetEventDescription">Informationen om eventet og datoen kommer senere.</p>
-                    <p class="kafhusetEventDate">[Dato] - KL [TID]</p>
-                </article>
+                        <h3 class="kafhusetEventTitle"><?= htmlspecialchars($event["title"] ?? "") ?></h3>
+                        <p class="kafhusetEventDescription"><?= htmlspecialchars($event["shortDescription"] ?? "") ?></p>
+                        <p class="kafhusetEventDate"><?= htmlspecialchars($eventDate . " - " . $eventTime) ?></p>
+                    </div>
+                <?php endforeach; ?>
             </div>
         </div>
-    </section>
-</main>
+    </div>
+</div>
 
 
 

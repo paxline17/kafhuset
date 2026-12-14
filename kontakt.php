@@ -28,8 +28,8 @@
 include "includes/navbar.php";
 ?>
 
-<main>
-    <section class="py-5">
+<div role="main">
+    <div class="py-5">
         <div class="container d-flex flex-column flex-lg-row gap-5">
 
             <div class="w-100">
@@ -48,7 +48,7 @@ include "includes/navbar.php";
             </div>
 
             <div class="w-100 bg-sand rounded-4 p-4">
-                <h2 class="fs-4 fw-bold">Skriv til os</h2>
+                <h2 class="contactFormTitle fs-4 fw-bold">Skriv til os</h2>
                 <p class="small mb-4">Udfyld formularen, så vender vi tilbage.</p>
 
                 <form id="contactForm" novalidate>
@@ -80,11 +80,11 @@ include "includes/navbar.php";
             </div>
 
         </div>
-    </section>
+    </div>
 
 
 
-</main>
+</div>
 
 
 

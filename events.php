@@ -99,38 +99,26 @@ foreach (array_merge($upcomingEvents, $pastEvents) as $event) {
                 $isPlaceholderImage = pathinfo($imagePath, PATHINFO_EXTENSION) === "svg";
                 $eventDate = !empty($event["date"]) ? date("d. m. Y", strtotime($event["date"])) : "[Dato]";
                 $eventTime = !empty($event["time"]["start"])
-                    ? "KL. " . $event["time"]["start"] . " - " . $event["time"]["end"]
+                    ? "KL. " . $event["time"]["start"] . " - " . ($event["time"]["end"] ?? "")
                     : "KL. [Tid]";
                 $modalDate = !empty($event["date"]) ? date("d F", strtotime($event["date"])) : "Dato kommer senere";
                 $modalTime = !empty($event["time"]["start"])
-                    ? $event["time"]["start"] . " - " . $event["time"]["end"]
+                    ? $event["time"]["start"] . " - " . ($event["time"]["end"] ?? "")
                     : "Tidspunkt kommer senere";
-                $modalLocation = $event["location"] ?? "";
-                $modalPrice = $event["price"]["amount"] ?? "";
                 ?>
                 <div class="col">
-                    <div class="bg-sand rounded-4 p-3 h-100 d-flex flex-column">
+                    <div class="kafhusetEvent">
                         <?php if (!empty($imagePath)): ?>
-                            <div class="ratio ratio-16x9 bg-white rounded-3 overflow-hidden mb-3">
-                                <img
-                                    class="w-100 h-100 <?= $isPlaceholderImage ? 'object-fit-contain p-3' : 'object-fit-cover' ?>"
-                                    src="<?= htmlspecialchars($imagePath) ?>"
-                                    alt="<?= htmlspecialchars($event["title"] ?? "Event") ?>"
-                                >
-                            </div>
+                            <img
+                                class="kafhusetEventImage <?= $isPlaceholderImage ? 'kafhusetEventImagePlaceholder' : '' ?>"
+                                src="<?= htmlspecialchars($imagePath) ?>"
+                                alt="<?= $isPlaceholderImage ? '' : htmlspecialchars($event["title"] ?? "Event") ?>"
+                            >
                         <?php endif; ?>
 
-                        <h3 class="fs-6 fw-bold mb-2">
-                            <?= htmlspecialchars($event["title"] ?? "") ?>
-                        </h3>
-
-                        <p class="small mb-3">
-                            <?= htmlspecialchars($event["shortDescription"] ?? "") ?>
-                        </p>
-
-                        <p class="small fw-bold mt-auto mb-2">
-                            <?= htmlspecialchars($eventDate . " - " . $eventTime) ?>
-                        </p>
+                        <h3 class="kafhusetEventTitle"><?= htmlspecialchars($event["title"] ?? "") ?></h3>
+                        <p class="kafhusetEventDescription"><?= htmlspecialchars($event["shortDescription"] ?? "") ?></p>
+                        <p class="kafhusetEventDate"><?= htmlspecialchars($eventDate . " - " . $eventTime) ?></p>
 
                         <button
                             type="button"
@@ -140,8 +128,8 @@ foreach (array_merge($upcomingEvents, $pastEvents) as $event) {
                             data-event-title="<?= htmlspecialchars($event["title"] ?? "") ?>"
                             data-event-date="<?= htmlspecialchars($modalDate) ?>"
                             data-event-time="<?= htmlspecialchars($modalTime) ?>"
-                            data-event-location="<?= htmlspecialchars($modalLocation) ?>"
-                            data-event-price="<?= htmlspecialchars((string) $modalPrice) ?>"
+                            data-event-location="<?= htmlspecialchars($event["location"] ?? "") ?>"
+                            data-event-price="<?= htmlspecialchars((string) ($event["price"]["amount"] ?? "")) ?>"
                             data-event-image="<?= htmlspecialchars($imagePath) ?>"
                             data-event-short="<?= htmlspecialchars($event["shortDescription"] ?? "") ?>"
                             data-event-description="<?= htmlspecialchars($event["description"] ?? "") ?>"
@@ -200,7 +188,7 @@ foreach (array_merge($upcomingEvents, $pastEvents) as $event) {
 
                 <div class="ticketCheckout d-none" id="ticketCheckout">
                     <div class="container-fluid p-3 p-md-4">
-                        <button type="button" class="btn btn-link text-dark px-0 mb-2" id="checkoutBack">
+                        <button type="button" class="btn btn-link text-black px-0 mb-2" id="checkoutBack">
                             <i class="bi bi-arrow-left me-2"></i>Tilbage til event
                         </button>
 
@@ -224,8 +212,8 @@ foreach (array_merge($upcomingEvents, $pastEvents) as $event) {
                                         <input class="form-control" id="buyerPhone" name="buyerPhone" type="text" autocomplete="tel">
                                     </div>
 
-                                    <fieldset class="mb-3">
-                                        <legend class="fs-6 fw-semibold">Betalingsmåde</legend>
+                                    <div class="mb-3" role="group" aria-labelledby="paymentMethodLabel">
+                                        <div class="fs-6 fw-semibold" id="paymentMethodLabel">Betalingsmåde</div>
 
                                         <div class="row g-2 mb-3">
                                             <div class="col-6">
@@ -244,7 +232,7 @@ foreach (array_merge($upcomingEvents, $pastEvents) as $event) {
                                                 </label>
                                             </div>
                                         </div>
-                                    </fieldset>
+                                    </div>
 
                                     <div id="cardPaymentFields">
                                         <div class="mb-3">

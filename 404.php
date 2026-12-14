@@ -20,15 +20,15 @@
 
 <?php include "includes/navbar.php"; ?>
 
-    <main class="errorPage container-fluid" aria-labelledby="error-title">
-        <section class="errorPageContent">
+    <div role="main" class="errorPage container-fluid" aria-labelledby="error-title">
+        <div class="errorPageContent">
             <p class="errorPageEyebrow">FEJL 404</p>
             <h1 class="errorPageTitle" id="error-title">Ups! Denne side er ikke på menuen</h1>
             <p class="errorPageMessage">Vi kan desværre ikke finde den side, du leder efter. Måske er den gået efter en kop kaffe?</p>
             <a class="errorPageButton" href="index.php">Tilbage til forsiden</a>
-        </section>
+        </div>
         <img class="errorPageIllustration" src="img/illustations/coffeeCupBrown.svg" alt="Illustration af en kop kaffe">
-    </main>
+    </div>
 
 <?php include "includes/footer.php"; ?>
 

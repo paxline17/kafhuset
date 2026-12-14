@@ -27,6 +27,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 @import "bootstrapComponents";
 
+// Generelt: navigation og footer
 .kafhusetNavbarBooking {
 	border-radius: 999px;
 }
@@ -40,7 +41,9 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	max-width: 96px;
 }
 
-.navbar {
+.navbar,
+footer {
+	font-family: "Inter", sans-serif;
 }
 
 body {
@@ -73,10 +76,10 @@ body {
 	font-display: swap;
 }
 
-
+// Forside (index.php)
 .kafhusetHome {
 	background: #faf9f7;
-	color: #654936;
+	color: #101010;
 }
 
 .kafhusetHomeHero {
@@ -160,7 +163,13 @@ body {
 }
 
 .kafhusetHomeMore:hover,
-.kafhusetHomeMore:focus-visible {
+.kafhusetHomeMore:focus-visible,
+.kafhusetCookieMore:hover,
+.kafhusetCookieMore:focus-visible,
+.kafhusetEventsAll:hover,
+.kafhusetEventsAll:focus-visible,
+.errorPageButton:hover,
+.errorPageButton:focus-visible {
 	background: #39401a;
 	color: #fff;
 }
@@ -240,6 +249,7 @@ body {
 	}
 }
 
+// Forside (index.php): månedens cookie
  .kafhusetCookie {
 	 background: #5c3f2d;
 	 color: #fff;
@@ -274,8 +284,191 @@ body {
 	margin: 0;
 	font-size: 14px;
 	line-height: 1.45;
+	font-weight: 400;
 }
 
+// Forside (index.php): fortsæt-link til cookieafsnittet
+.kafhusetCookieMore {
+	display: inline-flex;
+	min-height: 40px;
+	align-items: center;
+	justify-content: center;
+	margin-top: 14.4px;
+	padding: 8px 20px;
+	border-radius: 999px;
+	background: #4b5323;
+	color: #fff;
+	font-size: 12.8px;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+@media (min-width: 768px) {
+	.kafhusetCookie { padding: 52px 48px 64px; }
+	.kafhusetCookieInner {
+		flex-direction: row;
+		align-items: center;
+		gap: max(40px, min(5vw, 64px));
+	}
+	.kafhusetCookieImage {
+		flex: 0 1 50%;
+		width: 50%;
+		aspect-ratio: 1.35 / 1;
+	}
+	.kafhusetCookieCopy { flex: 1; }
+	.kafhusetCookieTitle { font-size: max(35.2px, min(3.4vw, 48px)); }
+	.kafhusetCookieDescription { font-size: 14.4px; }
+}
+
+
+// Forside (index.php): kommende events
+.kafhusetEvents {
+	padding: 32px 16px 40px;
+	background: #faf9f7;
+	color: #101010;
+}
+
+.kafhusetEventsInner {
+	max-width: 1184px;
+	margin-inline: auto;
+}
+
+.kafhusetEventsHeader {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 13.6px;
+	margin-bottom: 20px;
+}
+
+.kafhusetEventsTitle {
+	align-self: flex-start;
+	margin: 0;
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 1.2;
+	color: #101010;
+}
+
+.kafhusetEventsAll {
+	display: inline-flex;
+	min-height: 40px;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 18.4px;
+	border-radius: 999px;
+	background: #4b5323;
+	color: #fff;
+	font-size: 13.6px;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.kafhusetEventsList {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 20px;
+}
+
+.kafhusetEvent {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	height: 100%;
+	padding: 13.6px 13.6px 16px;
+	border-radius: 14.4px;
+	background: #d8c2ad;
+	color: #101010;
+}
+
+.kafhusetEventImage {
+	display: block;
+	width: 100%;
+	height: 152px;
+	margin-bottom: 12px;
+	border-radius: 10.4px;
+	background: #faf9f7;
+	object-fit: cover;
+}
+
+.kafhusetEventImagePlaceholder {
+	object-fit: contain;
+	padding: 10.4px;
+}
+
+.kafhusetEventTitle {
+	margin: 0 0 5.6px;
+	font-family: "Inter", sans-serif;
+	font-size: 16.8px;
+	font-weight: 700;
+	color: #101010;
+}
+
+.kafhusetEventDescription {
+	margin: 0 0 12px;
+	font-size: 13.6px;
+	line-height: 1.45;
+	color: #101010;
+}
+
+.kafhusetEventDate {
+	margin-top: auto;
+	margin-bottom: 0;
+	font-size: 12.8px;
+	font-weight: 700;
+	color: #101010;
+}
+
+.kafhusetEvent > .btn {
+	margin-top: 12px;
+}
+
+@media (min-width: 768px) {
+	.kafhusetEvents {
+		padding: 48px 32px 56px;
+	}
+
+	.kafhusetEventsHeader {
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+		margin-bottom: 24px;
+	}
+	.kafhusetEventsTitle {
+		font-size: 37.6px;
+	}
+
+	.kafhusetEventsList {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 28px;
+	}
+
+	.kafhusetEvent {
+		padding: 16px 16px 20px;
+	}
+
+	.kafhusetEventImage {
+		height: 184px;
+		margin-bottom: 14.4px;
+	}
+
+	.kafhusetEventTitle {
+		font-size: 17.6px;
+	}
+
+	.kafhusetEventDescription {
+		font-size: 13.12px;
+	}
+
+	.kafhusetEventDate {
+		font-size: 12.48px;
+	}
+}
+
+
+
+
+// Menukort (menukort.php) og Events (events.php)
 .menuPage,
 .eventPage {
 	background: #f9f9f9;
@@ -289,11 +482,11 @@ body {
 
 .menuTitle,
 .eventPage .eventTitle {
-	font-weight: 400;
 	line-height: 1.2;
 }
 
-.eventPage .eventHeader {
+.menuTitle {
+	font-weight: 400;
 }
 
 .eventPage .eventTitle {
@@ -391,7 +584,7 @@ body {
 	display: flex;
 	flex-direction: column;
 	background: #f9f9f9;
-	color: #3d3027;
+	color: #101010;
 }
 
 .eventModalCopy {
@@ -518,6 +711,7 @@ body {
 	}
 }
 
+// Menukort (menukort.php)
 .menuContent {
 	max-width: 1216px;
 }
@@ -542,168 +736,10 @@ body {
 	border-bottom: 1px solid #d1cbc8;
 }
 
-.kafhusetCookieMore {
-	display: inline-flex;
-	min-height: 40px;
-	align-items: center;
-	justify-content: center;
-	margin-top: 14.4px;
-	padding: 8px 20px;
-	border-radius: 999px;
-	background: #4b5323;
-	color: #fff;
-	font-size: 12.8px;
-	font-weight: 600;
-	text-decoration: none;
-}
-
-.kafhusetCookieMore:hover,
-.kafhusetCookieMore:focus-visible {
-	background: #39401a;
-	color: #fff;
-}
-
-@media (min-width: 768px) {
-	.kafhusetCookie { padding: 52px 48px 64px; }
-	.kafhusetCookieInner {
-		flex-direction: row;
-		align-items: center;
-		gap: max(40px, min(5vw, 64px));
-	}
-	.kafhusetCookieImage {
-		flex: 0 1 50%;
-		width: 50%;
-		aspect-ratio: 1.35 / 1;
-	}
-	.kafhusetCookieCopy { flex: 1; }
-	.kafhusetCookieTitle { font-size: max(35.2px, min(3.4vw, 48px)); }
-	.kafhusetCookieDescription { font-size: 14.4px; }
-}
-
-
-.kafhusetCookieDescription {
-	font-weight: 400;
-}
-
-
-.kafhusetCookieDescription {
-	font-weight: 400;
-}
-
-.kafhusetEvents {
-	padding: 32px 16px 40px;
-	background: #faf9f7;
-	color: #5c3f2d;
-}
-
-.kafhusetEventsInner {
-	max-width: 1184px;
-	margin-inline: auto;
-}
-
-.kafhusetEventsHeader {
-	display: flex;
-	flex-direction: column;
-	align-items: flex-end;
-	gap: 13.6px;
-	margin-bottom: 20px;
-}
-
-.kafhusetEventsTitle {
-	align-self: flex-start;
-	margin: 0;
-	font-size: 32px;
-	font-weight: 700;
-	line-height: 1.2;
-	color: #5c3f2d;
-}
-
-.kafhusetEventsAll {
-	display: inline-flex;
-	min-height: 40px;
-	align-items: center;
-	gap: 8px;
-	padding: 8px 18.4px;
-	border-radius: 999px;
-	background: #4b5323;
-	color: #fff;
-	font-size: 13.6px;
-	font-weight: 600;
-	text-decoration: none;
-}
-
-.kafhusetEventsAll:hover,
-.kafhusetEventsAll:focus-visible {
-	background: #39401a;
-	color: #fff;
-}
-
-.kafhusetEventsList {
-	display: grid;
-	grid-template-columns: 1fr;
-	gap: 20px;
-}
-
-.kafhusetEvent {
-	display: flex;
-	flex-direction: column;
-	min-width: 0;
-	padding: 13.6px 13.6px 16px;
-	border-radius: 14.4px;
-	background: #d8c2ad;
-	color: #2b211a;
-}
-
-.kafhusetEventImage {
-	display: block;
-	width: 100%;
-	height: 152px;
-	margin-bottom: 12px;
-	border-radius: 10.4px;
-	background: #faf9f7;
-	object-fit: cover;
-}
-
-.kafhusetEventImagePlaceholder {
-	object-fit: contain;
-	padding: 10.4px;
-}
-
-.kafhusetEventTitle {
-	margin: 0 0 5.6px;
-	font-size: 16.8px;
-	font-weight: 700;
-	color: #2b211a;
-}
-
-.kafhusetEventDescription {
-	margin: 0 0 12px;
-	font-size: 13.6px;
-	line-height: 1.45;
-	color: #3d3027;
-}
-
-.kafhusetEventDate {
-	margin-top: auto;
-	margin-bottom: 0;
-	font-size: 12.8px;
-	font-weight: 700;
-	color: #2b211a;
-}
-
-@media (min-width: 768px) {
-	.kafhusetEvents {
-		padding: 48px 32px 56px;
-	}
-
-	.kafhusetEventsHeader {
-		flex-direction: row;
-		align-items: center;
-		justify-content: space-between;
-		margin-bottom: 24px;
-	}
 .menuItemTopline {
 	display: flex;
+	width: 100%;
+	flex-wrap: nowrap;
 	align-items: baseline;
 	justify-content: space-between;
 	gap: 12px;
@@ -711,16 +747,21 @@ body {
 
 .menuItemName,
 .menuItemPrice {
+	font-family: "Inter", sans-serif;
 	font-size: 13px;
 	font-weight: 500;
 	line-height: 1.35;
 }
 
-	.kafhusetEventsTitle {
-		font-size: 37.6px;
-	}
+.menuItemName {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
 .menuItemPrice {
 	flex: 0 0 auto;
+	margin-left: auto;
+	text-align: right;
 	white-space: nowrap;
 }
 
@@ -731,39 +772,11 @@ body {
 	line-height: 1.45;
 }
 
-	.kafhusetEventsList {
-		grid-template-columns: repeat(3, minmax(0, 1fr));
-		gap: 28px;
-	}
-
-	.kafhusetEvent {
-		padding: 16px 16px 20px;
-	}
-
-	.kafhusetEventImage {
-		height: 184px;
-		margin-bottom: 14.4px;
-	}
-
-	.kafhusetEventTitle {
-		font-size: 17.6px;
-	}
-
-	.kafhusetEventDescription {
-		font-size: 13.12px;
-	}
-
-	.kafhusetEventDate {
-		font-size: 12.48px;
-	}
-}
-
-
-
+// Selskaber (selskaber.php)
 .partiesPage {
 	--party-ink: #543B2B;
 	--party-paper: #F9F8F7;
-	color: var(--party-ink);
+	color: #101010;
 	overflow-x: hidden;
 }
 
@@ -783,14 +796,14 @@ body {
 .partiesCopyEyebrow {
 	font-size: 14.4px;
 	font-weight: 700;
-	color: #5C3F2D;
+	color: #101010;
 	margin: 0 0 7.2px;
 }
 
 .partiesCopyTitle {
 	font-size: max(44.8px, min(11vw, 56px));
 	font-weight: 700;
-	color: #5C3F2D;
+	color: #101010;
 	line-height: 0.95;
 	margin: 0 0 12px;
 }
@@ -798,7 +811,7 @@ body {
 .partiesCopyText {
 	font-size: 15.2px;
 	line-height: 1.45;
-	color: #5C3F2D;
+	color: #101010;
 	margin: 0;
 	max-width: 448px;
 }
@@ -880,7 +893,7 @@ body {
 	.partiesCopyEyebrow {
 		font-size: 15.2px;
 		margin-bottom: 8px;
-		color: #5C3F2D;
+		color: #101010;
 	}
 
 	.partiesCopyTitle {
@@ -888,13 +901,13 @@ body {
 		line-height: 0.92;
 		max-width: 384px;
 		margin-bottom: 16px;
-		color: #5C3F2D;
+		color: #101010;
 	}
 
 	.partiesCopyText {
 		font-size: 15.2px;
 		line-height: 1.5;
-		color: #5C3F2D;
+		color: #101010;
 	}
 
 	.partiesPhotos {
@@ -946,7 +959,7 @@ body {
 }
 .partiesOccasions {
 	background: var(--party-paper, #F9F8F7);
-	color: var(--party-ink, #543B2B);
+	color: #101010;
 	padding: 48px 20px;
 }
 
@@ -961,14 +974,14 @@ body {
 .partiesOccasionsEyebrow {
 	font-size: 13.6px;
 	font-weight: 700;
-	color: #5C3F2D;
+	color: #101010;
 	margin: 0 0 6.4px;
 }
 
 .partiesOccasionsTitle {
 	font-size: max(41.6px, min(9vw, 57.6px));
 	font-weight: 700;
-	color: #5C3F2D;
+	color: #101010;
 	line-height: 0.95;
 	margin: 0 0 14.4px;
 }
@@ -976,7 +989,7 @@ body {
 .partiesOccasionsIntro {
 	font-size: 14.4px;
 	line-height: 1.5;
-	color: #5C3F2D;
+	color: #101010;
 	max-width: 448px;
 	margin: 0 0 20px;
 }
@@ -989,7 +1002,7 @@ body {
 	gap: 7.2px 32px;
 	max-width: 416px;
 	font-size: 14.08px;
-	color: #5C3F2D;
+	color: #101010;
 }
 
 .partiesOccasionsPhotos {
@@ -1047,12 +1060,12 @@ body {
 	font-weight: 700;
 	line-height: 1;
 	margin: 0 0 5.6px;
-	color: #5C3F2D;
+	color: #101010;
 }
 
 .partiesBookingIntro {
 	font-size: 13.6px;
-	color: #5C3F2D;
+	color: #101010;
 	margin: 0 0 21.6px;
 }
 
@@ -1102,6 +1115,7 @@ body {
 }
 
 .partiesBookingNote {
+	font-family: "Caveat", cursive;
 	font-size: 26.4px;
 	color: #fff;
 	text-align: center;
@@ -1174,8 +1188,9 @@ body {
 
 
 
+// Generelt: grundopsætning og typografi
 :root {
-	color: #5C3F2D;
+	color: #101010;
 	background: #f9f9f9;
 }
 h1,
@@ -1187,16 +1202,25 @@ h6 {
 	font-family: "Caveat", cursive;
 }
 
+.beliefTitle {
+	font-family: "Inter", sans-serif;
+}
+
+.contactFormTitle {
+	font-family: "Inter", sans-serif;
+}
+
 body {
 	min-width: 320px;
 	min-height: 100vh;
 	min-height: 100svh;
 	margin: 0;
 	background: #f9f9f9;
-	color: #5C3F2D;
+	color: #101010;
 	font-family: "Inter", sans-serif;
 }
 
+// 404-side (404.php)
 .errorPage {
 	display: grid;
 	min-height: 100vh;
@@ -1263,12 +1287,6 @@ body {
 	transition: background-color .15s ease-in-out;
 }
 
-.errorPageButton:hover,
-.errorPageButton:focus-visible {
-	background: #39401a;
-	color: #fff;
-}
-
 .errorPageIllustration {
 	grid-area: illustration;
 	display: block;
@@ -1276,6 +1294,7 @@ body {
 	height: auto;
 }
 
+// Book bord (bookbord.php)
 .bookbordtitle {
 	font-size: 36px;
 	font-weight: 400;
